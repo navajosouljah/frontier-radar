@@ -1758,7 +1758,7 @@
   },
   "JetBrains/thinkrail": {
     "repo": "JetBrains/thinkrail",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1766,7 +1766,7 @@
         "source": "public-page",
         "url": "https://github.com/JetBrains/thinkrail/security/advisories",
         "count": 0,
-        "latestRelease": "0.4.0",
+        "latestRelease": "0.5.0",
         "items": []
       },
       "searches": {
@@ -1777,7 +1777,7 @@
           "JetBrains/thinkrail malware",
           "JetBrains/thinkrail scam"
         ],
-        "results": 7,
+        "results": 5,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -1789,24 +1789,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "JetBrains/thinkrail",
-        "stars": 8472,
+        "stars": 8490,
         "forks": 543,
         "watchers": 24,
-        "openIssues": 252,
+        "openIssues": 256,
         "hasIssues": true,
         "contributors": 88,
-        "commits": 919,
+        "commits": 922,
         "created": "2026-07-08",
-        "pushed": "2026-11-26",
+        "pushed": "2026-11-28",
         "archived": false,
-        "ageDays": 143,
+        "ageDays": 145,
         "flags": []
       }
     }
   },
   "NVIDIA/SkillSpector": {
     "repo": "NVIDIA/SkillSpector",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1837,24 +1837,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "NVIDIA/SkillSpector",
-        "stars": 27876,
-        "forks": 2502,
-        "watchers": 102,
-        "openIssues": 174,
+        "stars": 28132,
+        "forks": 2528,
+        "watchers": 103,
+        "openIssues": 175,
         "hasIssues": true,
-        "contributors": 127,
-        "commits": 3132,
+        "contributors": 130,
+        "commits": 3145,
         "created": "2026-03-21",
-        "pushed": "2026-11-25",
+        "pushed": "2026-11-29",
         "archived": false,
-        "ageDays": 252,
+        "ageDays": 254,
         "flags": []
       }
     }
   },
   "anthropics/knowledge-work-plugins": {
     "repo": "anthropics/knowledge-work-plugins",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1885,8 +1885,8 @@
       "activity": {
         "source": "public-page",
         "canonical": "anthropics/knowledge-work-plugins",
-        "stars": 37158,
-        "forks": 4124,
+        "stars": 37293,
+        "forks": 4150,
         "watchers": 234,
         "openIssues": 177,
         "hasIssues": true,
@@ -1895,14 +1895,14 @@
         "created": "2026-01-23",
         "pushed": "2026-11-23",
         "archived": false,
-        "ageDays": 309,
+        "ageDays": 311,
         "flags": []
       }
     }
   },
   "microsoft/skill-recorder": {
     "repo": "microsoft/skill-recorder",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1921,7 +1921,7 @@
           "microsoft/skill-recorder malware",
           "microsoft/skill-recorder scam"
         ],
-        "results": 8,
+        "results": 10,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -1933,24 +1933,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "microsoft/skill-recorder",
-        "stars": 5928,
-        "forks": 667,
+        "stars": 5935,
+        "forks": 669,
         "watchers": 31,
-        "openIssues": 50,
+        "openIssues": 51,
         "hasIssues": true,
         "contributors": 8,
         "commits": 176,
         "created": "2026-07-29",
         "pushed": "2026-11-23",
         "archived": false,
-        "ageDays": 122,
+        "ageDays": 124,
         "flags": []
       }
     }
   },
   "google-gemini/gemini-cli": {
     "repo": "google-gemini/gemini-cli",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1981,24 +1981,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "google-gemini/gemini-cli",
-        "stars": 109223,
-        "forks": 15013,
-        "watchers": 580,
-        "openIssues": 754,
+        "stars": 109354,
+        "forks": 15038,
+        "watchers": 579,
+        "openIssues": 768,
         "hasIssues": true,
         "contributors": 701,
         "commits": 6648,
         "created": "2025-04-17",
         "pushed": "2026-11-25",
         "archived": false,
-        "ageDays": 590,
+        "ageDays": 592,
         "flags": []
       }
     }
   },
   "HKUDS/DeepTutor": {
     "repo": "HKUDS/DeepTutor",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2017,7 +2017,7 @@
           "HKUDS/DeepTutor malware",
           "HKUDS/DeepTutor scam"
         ],
-        "results": 3,
+        "results": 0,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -2029,24 +2029,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/DeepTutor",
-        "stars": 63651,
-        "forks": 7675,
-        "watchers": 238,
-        "openIssues": 530,
+        "stars": 64167,
+        "forks": 7741,
+        "watchers": 235,
+        "openIssues": 532,
         "hasIssues": true,
         "contributors": 332,
-        "commits": 4126,
+        "commits": 4127,
         "created": "2025-12-28",
-        "pushed": "2026-11-27",
+        "pushed": "2026-11-28",
         "archived": false,
-        "ageDays": 335,
+        "ageDays": 337,
         "flags": []
       }
     }
   },
   "TauricResearch/TradingAgents": {
     "repo": "TauricResearch/TradingAgents",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2077,17 +2077,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "TauricResearch/TradingAgents",
-        "stars": 123892,
-        "forks": 23722,
-        "watchers": 922,
-        "openIssues": 164,
+        "stars": 124087,
+        "forks": 23745,
+        "watchers": 923,
+        "openIssues": 169,
         "hasIssues": true,
         "contributors": 24,
         "commits": 519,
         "created": "2024-12-28",
         "pushed": "2026-11-25",
         "archived": false,
-        "ageDays": 700,
+        "ageDays": 702,
         "flags": []
       }
     }
@@ -2190,7 +2190,7 @@
   },
   "obra/superpowers": {
     "repo": "obra/superpowers",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2221,24 +2221,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "obra/superpowers",
-        "stars": 327908,
-        "forks": 29124,
-        "watchers": 1184,
-        "openIssues": 373,
+        "stars": 329465,
+        "forks": 29337,
+        "watchers": 1191,
+        "openIssues": 377,
         "hasIssues": true,
         "contributors": 66,
         "commits": 687,
         "created": "2025-10-09",
         "pushed": "2026-11-03",
         "archived": false,
-        "ageDays": 415,
+        "ageDays": 417,
         "flags": []
       }
     }
   },
   "milind-soni/OpenMausBot": {
     "repo": "milind-soni/OpenMausBot",
-    "checked": "2026-11-27",
+    "checked": "2026-11-29",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2246,7 +2246,7 @@
         "source": "public-page",
         "url": "https://github.com/milind-soni/OpenMausBot/security/advisories",
         "count": 0,
-        "latestRelease": "0.1.184",
+        "latestRelease": "0.1.187",
         "items": []
       },
       "searches": {
@@ -2269,17 +2269,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "milind-soni/OpenMausBot",
-        "stars": 28404,
-        "forks": 4035,
-        "watchers": 68,
-        "openIssues": 1432,
+        "stars": 28950,
+        "forks": 4117,
+        "watchers": 70,
+        "openIssues": 1408,
         "hasIssues": true,
-        "contributors": 328,
-        "commits": 14103,
+        "contributors": 334,
+        "commits": 14633,
         "created": "2026-08-11",
-        "pushed": "2026-11-27",
+        "pushed": "2026-11-29",
         "archived": false,
-        "ageDays": 109,
+        "ageDays": 111,
         "flags": []
       }
     }

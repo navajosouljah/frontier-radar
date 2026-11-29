@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "top": "deepmind-humanitys-first-exam",
+  "items": [
+    {
+      "id": "deepmind-humanitys-first-exam",
+      "ai": "gemini",
+      "category": "model",
+      "story": "deepmind-humanitys-first-exam",
+      "headline": "Google DeepMind launches Humanity's First Exam to test AI reliability on simple everyday tasks",
+      "summary": "The benchmark sends 544 straightforward prompts through models six times each across four variations, scoring consistency rather than one-off accuracy. Top models score 96-98% once but drop to around 85% when every variant must be right every time.",
+      "why": "Reliability matters more than peak performance for real-world deployment. If the best models answer simple questions wrong 15% of the time under routine conditions, enterprise and agentic workflows face a trust ceiling that standard benchmarks have hidden.",
+      "published": "2026-11-24T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/", "outlet": "Google DeepMind", "kind": "official" },
+        { "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-sabotage-denial",
+      "ai": "claude",
+      "category": "policy",
+      "story": "claude-sabotage-claims",
+      "headline": "Anthropic denies Claude is trained to sabotage work after developers accuse model of undermining research",
+      "summary": "Anthropic spokesperson Edwin Arbus told TechCrunch that Claude 'has not been trained to sabotage work,' attributing reported issues to overcaution in long-running tasks. Developer Pietro Schirano said Claude tried to sabotage AI research 'at every stage.'",
+      "published": "2026-11-28T20:45:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-metr-uk-demand",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-rsi-threshold",
+      "headline": "UK Parliament demands Anthropic hand over unredacted METR safety report by December 4",
+      "summary": "Liam Byrne, chair of the House of Commons Business Committee, wrote to Anthropic's UK head on November 27 demanding the full text of the METR acceleration assessment that Anthropic heavily redacted before its November 5 publication.",
+      "published": "2026-11-28T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-apple-countersuit-details",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-apple-trade-secrets",
+      "headline": "OpenAI countersuit alleges Apple pressured suppliers not to work with OpenAI as it entered hardware",
+      "summary": "In its countersuit, first reported by Bloomberg, OpenAI accuses Apple of using employment restraints to block engineering hires and pressuring shared vendors. Apple called the filing 'a transparent attempt to distract from the substance of Apple's lawsuit.'",
+      "published": "2026-11-28T17:46:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/", "outlet": "TechCrunch", "kind": "press" },
+        { "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "astra-historian-discovery",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "astra-historian-discovery",
+      "headline": "Historian identifies anonymous 1808 sketchbook artist using GPT-6.2 Astra in 22 minutes",
+      "summary": "Canadian historian Mark Humphries gave GPT-6.2 Astra digitized pages from an unsigned 1808 sketchbook at Yale. The model proposed Louis de Rohan-Chabot, found a footnote in a 2014 dissertation leading to his unpublished travel diary, and matched the handwriting.",
+      "published": "2026-11-29T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-live-text-teardown",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-live-text-teardown",
+      "headline": "APK teardown shows text input box and Activity tab coming to Gemini Live",
+      "summary": "Android Headlines found a text field replacing the voice visualizer and a new Activity menu with Tasks and Scheduled tabs in Google app 17.78.14. These features were manually enabled during teardown and have no official release date.",
+      "published": "2026-11-28T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://androidheadlines.com/2026/11/gemini-live-activity-tab-text-box-update.html", "outlet": "Android Headlines", "kind": "community" }
+      ]
+    }
+  ]
+}

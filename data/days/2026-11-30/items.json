@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "top": "openai-astra-exoplanet-search",
+  "items": [
+    {
+      "id": "openai-astra-exoplanet-search",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "openai-astra-exoplanet-search",
+      "headline": "OpenAI engineer and amateur astronomer use Codex and Astra to flag exoplanet candidates in NASA data",
+      "summary": "Kevin Bond scanned 100K Kepler stars with Codex, flagging 200+ signals including two strong candidates. Ethan Byrd ran Astra on 19M TESS stars, producing 49 candidates. A SETI Institute astronomer independently found Bond's two signals, though none are confirmed.",
+      "why": "Citizen scientists matching professional astronomers' findings with AI coding tools signals a shift in space science. If the candidates hold up, it shows AI agents can mine archival data at scales individual researchers could never attempt.",
+      "published": "2026-11-24T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/searching-for-distant-planets-with-astra/", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "cirg-cryptanalysis-panel",
+      "ai": "claude",
+      "category": "model",
+      "story": "cirg-cryptanalysis-panel",
+      "headline": "21-member cryptography panel prepares statement amid hints AI labs cracked a theoretical barrier",
+      "summary": "The Cryptography Incident Review Group, with experts from Stanford, MIT, and Johns Hopkins, lists a forthcoming statement. Scott Aaronson writes the breakthrough will not immediately endanger deployed cryptosystems. A VP != VNP proof appeared in an Anthropic GitHub repo.",
+      "published": "2026-11-29T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-notebook-spaced-repetition",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-notebook-spaced-repetition",
+      "headline": "Hidden UI shows Google preparing spaced repetition for Gemini Notebook Flashcards",
+      "summary": "TestingCatalog found a hidden notice reading 'now powered by spaced repetition' with a Try it button in Gemini Notebook's Studio panel. An Include Images toggle is already visible in the flashcard setup dialog. No official release date.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-prepares-spaced-repetition-for-gemini-notebook-flashcards/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

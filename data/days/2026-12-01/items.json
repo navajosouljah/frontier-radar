@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-01",
+  "top": "anthropic-pacing-frontier",
+  "items": [
+    {
+      "id": "anthropic-pacing-frontier",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-pacing-frontier",
+      "headline": "Anthropic delays next Claude model by six weeks, moves 100+ staff to safety teams",
+      "summary": "CEO Dario Amodei's essay announces pretraining pushed from November to January. Over 100 employees shifted to alignment and security. Proposes binding legislation including 60-90 day waiting periods and mandatory risk assessments.",
+      "why": "Anthropic is the first major lab to voluntarily delay a frontier model and shift over 100 staff to safety in a single action. Combined with OpenAI's same-day call for superintelligence standards, this signals an industry shift toward external safety constraints.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2", "outlet": "Dario Amodei", "kind": "press" },
+        { "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/", "outlet": "TechCrunch", "kind": "press" },
+        { "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "cirg-cryptanalysis-confirmed",
+      "ai": "claude",
+      "category": "model",
+      "story": "cirg-cryptanalysis-panel",
+      "headline": "CIRG confirms Claude's lattice cryptography finding is real but poses no near-term threat",
+      "summary": "The 21-member Cryptography Incident Review Group assessed Anthropic's research shared Nov 16. The quantum attack is 'galactic' in scale and does not compromise NIST's ML-KEM or ML-DSA standards. CIRG recommends continuing the post-quantum transition.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://cirg.org/statements/1/", "outlet": "CIRG", "kind": "expert" },
+        { "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-superintelligence-standards",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-superintelligence-standards",
+      "headline": "OpenAI proposes shared superintelligence standards, says it paused training in September",
+      "summary": "Sam Altman and Greg Brockman argue AI should keep people in control. They propose adjustable intelligence limits and capability thresholds requiring safety proof. OpenAI reveals it paused training its most capable models in September.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/", "outlet": "The Decoder", "kind": "press" },
+        { "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "cursor-grok-build",
+      "ai": "grok",
+      "category": "apps",
+      "story": "cursor-grok-build",
+      "headline": "SpaceXAI retires Cursor brand, merges it into Grok Build with rebuilt Agents Window",
+      "summary": "Cursor becomes the Grok Build desktop app. Features include a 3x faster Agents Window, multiplayer projects, hosted apps, and computer use. Teams must switch from Cursor to Build integrations by Dec 7.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://grok.com/news/cursor-is-now-grok-build", "outlet": "SpaceXAI", "kind": "official" },
+        { "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-sonnet-4-5-retired",
+      "ai": "claude",
+      "category": "model",
+      "story": "claude-sonnet-4-5-retired",
+      "headline": "Claude Sonnet 4.5 retired; fast mode removed for Opus 4.8",
+      "summary": "API requests to claude-sonnet-4-5 now return errors. Fast mode on Opus 4.8 also errors. Anthropic recommends migrating to Sonnet 5.5 and Opus 5.5 respectively.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://docs.claude.com/en/release-notes/api", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-projects-beta",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-projects-beta",
+      "headline": "Claude launches Projects beta for Team and Enterprise plans",
+      "summary": "A new version of Projects rolls out in beta for Team and Enterprise. Org owners can enable it in settings. For eligible Team orgs, it auto-enables Dec 9 unless disabled beforehand.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://docs.claude.com/en/release-notes/claude-apps", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-2-5-rerouting",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-2-5-rerouting",
+      "headline": "Gemini 2.5 Pro and Flash API requests rerouted to newer models starting today",
+      "summary": "Effective Dec 1, gemini-2.5-pro routes to gemini-3.8-flash and gemini-2.5-flash to gemini-3.5-flash-lite. Billing changes to replacement model rates. Gemini 2.5 Flash-Lite is not affected.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://ai.google.dev/gemini-api/docs/models", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-live-events",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-live-events",
+      "headline": "ChatGPT can now search for live concerts, sports, and shows by city",
+      "summary": "Users can find event details and ticket links for concerts, sports, comedy, and theater. Rolling out in the US to paid and free users, excluding Teams and Enterprise plans.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "codex-browser-desktop",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "codex-browser-desktop",
+      "headline": "Codex reportedly gains browser and desktop control in Codex Cloud",
+      "summary": "OpenAI's coding agent can reportedly operate a browser and desktop in Codex Cloud to build, test, and debug web apps. Users can watch in real time or SSH into the VM. Available to Plus, Pro, and Business customers.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-memory-controls",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-memory-controls",
+      "headline": "Hidden UI shows Claude preparing app-specific memory permissions and one-click export",
+      "summary": "TestingCatalog found settings for controlling how Claude Code accesses memory, including a read-only option. A one-click export would let users download their memory as a Markdown ZIP file.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "google-training-data-reversal",
+      "ai": "gemini",
+      "category": "policy",
+      "story": "google-training-data-reversal",
+      "headline": "Google reportedly reverses policy that used search history to train AI models",
+      "summary": "Users can now keep search history without it being used for AI training. A standalone opt-out setting rolls out globally. The original all-or-nothing policy from June 2026 drew criticism from EFF and CFA.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openclaw-google-ai-subs",
+      "ai": "gemini",
+      "category": "apps",
+      "story": "openclaw-google-ai-subs",
+      "headline": "Google AI subscriptions may come to OpenClaw on December 2",
+      "summary": "OpenClaw scheduled Logan Kilpatrick of Google DeepMind on its Dec 2 podcast. Kilpatrick teased 'December 2nd we take the first step.' Would let Google AI subscribers run Gemini models inside OpenClaw.",
+      "published": "2026-11-30T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-ai-subscriptions-may-come-to-openclaw-on-december-2/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

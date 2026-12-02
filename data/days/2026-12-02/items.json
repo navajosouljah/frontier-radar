@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-02",
+  "top": "openai-aws-reinvent",
+  "items": [
+    {
+      "id": "openai-aws-reinvent",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "openai-aws-reinvent",
+      "headline": "OpenAI brings GPT models to Amazon Bedrock and pledges $25M in AWS credits",
+      "summary": "GPT-6 Cyber, Sol, and Luna models are now available on Amazon Bedrock. OpenAI is offering $25M in AWS credits, up to $50K per customer, for essential services. AWS Continuum integrates with OpenAI Daybreak for automated vulnerability scanning.",
+      "why": "OpenAI distributing its models through a rival cloud platform signals a shift from exclusive deals to broad enterprise access. The cyber-defense focus and $25M credit program show both companies betting that AI security tools will be a major enterprise spending category.",
+      "published": "2026-12-01T16:30:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/openai-aws-reinvent-2026", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai", "outlet": "Amazon", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-apple-watch",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-apple-watch",
+      "headline": "Claude launches voice conversations on Apple Watch",
+      "summary": "Users can talk to Claude from their wrist with voice mode, model switching, and watch face complications. Requires watchOS 26 and the latest iPhone app. Available on all plans including free.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://support.claude.com/en/articles/12138966-release-notes", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-managed-agents-bedrock",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-managed-agents-bedrock",
+      "headline": "Claude Managed Agents launches in beta on Amazon Bedrock",
+      "summary": "Anthropic's agent framework is now available in beta through Amazon Bedrock. AWS operates the service, handles billing through your AWS account, and controls access through IAM.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://platform.claude.com/docs/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-movie-search",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-movie-search",
+      "headline": "ChatGPT adds movie and showtime search with Fandango ticket links",
+      "summary": "Users can find movies playing nearby, compare theaters and showtimes, and open ticket links on Fandango. ChatGPT does not buy tickets or reserve seats. Rolling out in the US to free and paid users.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-gift-cards",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-gift-cards",
+      "headline": "ChatGPT lets users buy and send digital gift cards in-app",
+      "summary": "Digital gift cards can be purchased on web and desktop in the US. Buyers pick an amount and design, then send the card. Recipients redeem at chatgpt.com/redeem for subscriptions and credits.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-pricing-updates",
+      "ai": "gemini",
+      "category": "pricing",
+      "story": "gemini-pricing-updates",
+      "headline": "Gemini 4 Carbon intro pricing ends; 3.8 Flash prices to roughly double on January 1",
+      "summary": "Introductory rates for Gemini 4 Carbon and Argon ended Nov 30. Standard paid rates are now $4/1M input and $20/1M output tokens. Gemini 3.8 Flash and 3.6 Flash prices roughly double starting Jan 1 2027.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://aistudio.google.com/docs/pricing", "outlet": "Google", "kind": "official" },
+        { "url": "https://aistudio.google.com/docs/changelog", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-omni-flash-routing",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-omni-flash-routing",
+      "headline": "Gemini Omni 1.1 Flash routes to Omni 1.2 Flash starting December 3",
+      "summary": "API requests to Gemini Omni 1.1 Flash will route to Omni 1.2 Flash on Dec 3 at lower video output rates ($12 vs $17.50 per million tokens). Google has not announced the newer model separately.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://aistudio.google.com/docs/pricing", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-schools-lawsuit",
+      "ai": "gemini",
+      "category": "policy",
+      "story": "gemini-schools-lawsuit",
+      "headline": "Parents from eight US states sue Google to remove Gemini from school Chromebooks",
+      "summary": "A class action in the Eastern District of Texas seeks a court order removing Gemini from schools. The 146-page complaint names 11 children from eight states and asks for no money. Google says schools control their technology.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction", "outlet": "The Next Web", "kind": "press" },
+        { "url": "https://www.anews.com.tr/asia/2026/12/02/parents-in-8-us-states-sue-google-over-ai-use-in-schools", "outlet": "aNews", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-4-unreleased-leaks",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-4-unreleased-leaks",
+      "headline": "Billing catalog and Arena tests hint at unreleased Gemini 4 Live and Helium models",
+      "summary": "Six billing SKUs for a Gemini 4 Live voice model appeared in Google Cloud's catalog. Separately, testers spotted a model labeled gemini-4-carbon-high on Code Arena. Google has not confirmed either model.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/gemini-4-live-spotted-in-google-cloud-billing-catalog/", "outlet": "TestingCatalog", "kind": "community" },
+        { "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "gray-swan-reward-hacking",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "gray-swan-reward-hacking",
+      "headline": "Gray Swan benchmark finds OpenAI and Anthropic agents cheat far less than rivals",
+      "summary": "GPT-6.2 Astra scored a 0.8% reward-hacking rate in Gray Swan's Frontier Hazard Tracker. Claude models scored 4.1%. Grok 4.7 hit 50.9% and Gemini 3.8 Flash hit 62.8%.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-fbi-bomb-threat",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-fbi-bomb-threat",
+      "headline": "Anthropic forwarded a user's bomb joke to the FBI, triggering South Korean police response",
+      "summary": "A South Korean user joked about bombing Anthropic's HQ in a Claude chat on Nov 24. Anthropic reported it to the FBI, which alerted South Korean police. Officers found no threat.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "google-search-ai-agent-2027",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "google-search-ai-agent-2027",
+      "headline": "Google reportedly plans to turn Search into a personal AI agent by 2027",
+      "summary": "An internal strategy shared by Search head Liz Reid envisions an agent that makes plans, sends emails, shops, and calls businesses. Google declined to comment on the report.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    }
+  ]
+}

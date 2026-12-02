@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "debate": {
+    "title": "Will Anthropic's training pause change the industry?",
+    "consensus": "Safety researchers welcome the delay but question whether evaluations are keeping pace and whether Anthropic will follow through.",
+    "story": "anthropic-pacing-frontier"
+  },
+  "quotes": [
+    {
+      "person": "Neel Nanda",
+      "role": "Mechanistic interpretability researcher, Google DeepMind",
+      "outlet": "The Quote Tweet",
+      "url": "https://thequotetweet.substack.com/p/tweets-anthropic-delays-its-next",
+      "quote": "This is great, I'm very excited to see Anthropic starting to take serious action about pacing!",
+      "stance": "impressed",
+      "ai": "claude",
+      "story": "anthropic-pacing-frontier",
+      "said": "2026-11-30"
+    },
+    {
+      "person": "Marius Hobbhahn",
+      "role": "CEO, Apollo Research",
+      "outlet": "The Quote Tweet",
+      "url": "https://thequotetweet.substack.com/p/tweets-anthropic-delays-its-next",
+      "quote": "I think the embedded evals efforts in the field are moving way too slow.",
+      "stance": "skeptical",
+      "ai": "claude",
+      "story": "anthropic-pacing-frontier",
+      "said": "2026-11-30"
+    },
+    {
+      "person": "Charlie Bullock",
+      "role": "Senior Policy Director, LawAI",
+      "outlet": "The Quote Tweet",
+      "url": "https://thequotetweet.substack.com/p/tweets-anthropic-delays-its-next",
+      "quote": "But I do not believe that Anthropic will do that.",
+      "stance": "skeptical",
+      "ai": "claude",
+      "story": "anthropic-pacing-frontier",
+      "said": "2026-11-30"
+    }
+  ]
+}

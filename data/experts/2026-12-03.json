@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "debate": {
+    "title": "How urgent is the shift to post-quantum cryptography?",
+    "consensus": "Industry leaders agree migration should start immediately. The joint statement says there is no immediate widespread threat, but agencies warn that adversaries are already collecting encrypted data to decrypt later.",
+    "story": "post-quantum-crypto-statement"
+  },
+  "quotes": [
+    {
+      "person": "Matthew Prince",
+      "role": "CEO of Cloudflare",
+      "outlet": "Simon Willison's blog",
+      "url": "https://simonwillison.net/",
+      "quote": "Do not ignore this. Do not underestimate it.",
+      "stance": "other",
+      "ai": "claude",
+      "story": "post-quantum-crypto-statement",
+      "said": "2026-12-03"
+    }
+  ]
+}

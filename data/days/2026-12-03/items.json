@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-03",
+  "top": "gemini-4-live",
+  "items": [
+    {
+      "id": "gemini-4-live",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-4-live",
+      "headline": "Google launches Gemini 4 Live and Gemini 4 Live Translate with sub-400ms voice latency",
+      "summary": "Gemini 4 Live cuts time to first audio by over 3x to 0.39 seconds, scores 79.6% on Tau Voice v2, and adds proactive video and custom voice replication. Live Translate supports 70+ languages with nearly halved start time. Both are live in the Gemini app, Translate, Meet, and AI glasses arrive Dec 10.",
+      "why": "Google's new voice model delivers sub-400ms latency and proactive video, reaching consumers through the Gemini app, Translate, Meet, and AI glasses on December 10. The simultaneous rollout across consumer apps, enterprise APIs, and hardware shows Google using real-time voice to compete for the always-on AI assistant market.",
+      "published": "2026-12-02T17:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", "outlet": "Google", "kind": "official" },
+        { "url": "https://aistudio.google.com/docs/changelog", "outlet": "Google AI Studio", "kind": "official" },
+        { "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "chatgpt-dots-plus",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-dots-plus",
+      "headline": "OpenAI rolls out dots to ChatGPT Plus worldwide with Wallet checkout and 1Password login",
+      "summary": "Proactive AI assistants called dots are now on Plus, Pro, Business, and Enterprise plans globally, including the EEA and UK. ChatGPT Wallet, built with Amex, Chase, Mastercard, and Visa, lets dots complete purchases with user approval. Enterprise gets a free trial through Jan 13 2027.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/", "outlet": "TechCrunch", "kind": "press" },
+        { "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-salesforce-expansion",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "openai-salesforce-expansion",
+      "headline": "OpenAI and Salesforce expand partnership with Marketing Cloud and Revenue Cloud workflows",
+      "summary": "An enhanced Salesforce plugin in beta adds Marketing Cloud campaigns, Revenue Cloud quoting, and new Sales Cloud skills to ChatGPT. A Tableau plugin lets users explore data and publish visualizations. Slack Voice, powered by GPT-Live models, enables voice conversations with Slackbot.",
+      "published": "2026-12-02T01:05:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/expanding-our-salesforce-partnership", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "post-quantum-crypto-statement",
+      "ai": "claude",
+      "category": "policy",
+      "story": "post-quantum-crypto-statement",
+      "headline": "Anthropic, Google, OpenAI, and five others pledge to accelerate post-quantum cryptography migration",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a joint statement backing NIST post-quantum cryptography standards. NSA and CISA warned AI models could threaten current encryption. Anthropic reported Claude found weaknesses in HAWK, a PQC candidate.",
+      "published": "2026-12-02T08:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://openai.com/index/joint-statement-post-quantum-cryptography", "outlet": "OpenAI", "kind": "press" },
+        { "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-cursor-spacex-reversal",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "openai-cursor-spacex-reversal",
+      "headline": "OpenAI reverses Cursor cutoff and keeps its models available in Grok Build after SpaceX deal",
+      "summary": "OpenAI reached a new agreement with SpaceX to continue offering its models in Grok Build, formerly Cursor. The deal adds stronger protections on model usage and expands access to OpenAI's Astra models for more developers and businesses.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-on-premises-aws",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-on-premises-aws",
+      "headline": "AWS brings Claude to customer data centers for the first time through AI Factories",
+      "summary": "Enterprise customers can run Claude on-premises through AWS AI Factories, announced at re:Invent. The customer supplies power and space while AWS provides Trainium chips, GPUs, and managed services. Nitro v7 hardware isolation ensures neither Amazon nor Anthropic can access prompts or outputs.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-model-deprecations",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-model-deprecations",
+      "headline": "Google will route Gemini 4 Argon to Carbon on December 15; Gemini 2.5 models reach end of life",
+      "summary": "API requests to gemini-4-argon redirect to gemini-4-carbon at Carbon rates on Dec 15. Carbon may use more thinking tokens, so developers should check thinking levels and timeouts. Gemini 2.5 Pro now routes to 3.8 Flash and 2.5 Flash to 3.5 Flash Lite, both effective Dec 1.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://aistudio.google.com/docs/changelog", "outlet": "Google AI Studio", "kind": "official" }
+      ]
+    },
+    {
+      "id": "riemann-proof-prize",
+      "ai": "claude",
+      "category": "policy",
+      "story": "riemann-proof-prize",
+      "headline": "Clay Mathematics Institute weighing whether AI-assisted Riemann hypothesis proof qualifies for $1M prize",
+      "summary": "Anthropic mathematician Levent Alpoge claimed in November that he solved the Riemann hypothesis working with Claude. The Lean community verified the proof. Clay Institute president Martin Bridson told the BBC a decision is pending because the prize rules predate AI.",
+      "published": "2026-12-02T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/", "outlet": "The Decoder", "kind": "press" },
+        { "url": "https://www.anthropic.com/research/riemann-zeta", "outlet": "Anthropic", "kind": "official" }
+      ]
+    }
+  ]
+}

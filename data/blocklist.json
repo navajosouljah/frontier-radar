@@ -16,5 +16,17 @@
     "date": "2026-11-27",
     "kind": "open-advisories",
     "reason": "1 open CVE(s) found by search: CVE-2026-83497 high (unpatched)"
+  },
+  {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "date": "2026-12-04",
+    "kind": "open-advisories",
+    "reason": "4 open advisory(ies): GHSA-4wf7-g5hc-fwv5 moderate (unpatched), GHSA-pmmw-qpcm-xcgj high (unpatched), GHSA-vf2h-gj32-wqpj moderate (unpatched), GHSA-7r2g-4cwq-g66g low (unpatched)"
+  },
+  {
+    "repo": "HKUDS/DeepTutor",
+    "date": "2026-12-04",
+    "kind": "open-advisories",
+    "reason": "1 open CVE(s) found by search: CVE-2026-142227 low (unpatched)"
   }
 ]

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "debate": {
+    "title": "Has AI cracked the Riemann hypothesis, or just the formal verification?",
+    "consensus": "A Fields Medalist expects the proof to hold, but other mathematicians warn the Lean-verified result is a 'black box' with no human understanding of why it works.",
+    "story": "riemann-proof-prize"
+  },
+  "quotes": [
+    {
+      "person": "Matthew Prince",
+      "role": "CEO, Cloudflare",
+      "outlet": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "quote": "Do not ignore this. Do not underestimate it.",
+      "stance": "other",
+      "ai": "claude",
+      "story": "post-quantum-crypto-statement",
+      "said": "2026-12-03"
+    },
+    {
+      "person": "James Maynard",
+      "role": "Professor of Number Theory, University of Oxford (Fields Medalist)",
+      "outlet": "Science Media Centre",
+      "url": "https://www.sciencemediacentre.org/?p=58805",
+      "quote": "I suspect that the proof will turn out to be correct.",
+      "stance": "impressed",
+      "ai": "claude",
+      "story": "riemann-proof-prize",
+      "said": "2026-11-24"
+    },
+    {
+      "person": "Kevin Buzzard",
+      "role": "Professor of Pure Mathematics, Imperial College London",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+      "quote": "At the minute, we don't even know why the theorem is true.",
+      "stance": "skeptical",
+      "ai": "claude",
+      "story": "riemann-proof-prize",
+      "said": "2026-11-21"
+    },
+    {
+      "person": "Abhishek Saha",
+      "role": "Professor of Mathematics, Queen Mary University of London",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+      "quote": "This claimed proof, if correct, shatters my model of reality.",
+      "stance": "impressed",
+      "ai": "claude",
+      "story": "riemann-proof-prize",
+      "said": "2026-11-21"
+    }
+  ]
+}

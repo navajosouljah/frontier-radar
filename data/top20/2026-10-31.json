@@ -148,22 +148,6 @@
     {
       "rank": 10,
       "kind": "repo",
-      "name": "DeepTutor",
-      "ai": "chatgpt",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "oneliner": "Lifelong personalized tutoring agent that adapts to each student over time.",
-      "why": "51K total stars; from HKU Data Science Lab, one of the first research-backed AI tutoring agents.",
-      "sources": [
-        {
-          "url": "https://github.com/trending?since=weekly",
-          "outlet": "GitHub trending",
-          "kind": "community"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "kind": "repo",
       "name": "Lightpanda Browser",
       "ai": "chatgpt",
       "url": "https://github.com/lightpanda-io/browser",
@@ -178,7 +162,7 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 11,
       "kind": "repo",
       "name": "Knowledge Work Plugins",
       "ai": "claude",
@@ -194,7 +178,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 12,
       "kind": "repo",
       "name": "SkillSpector",
       "ai": "claude",
@@ -210,7 +194,7 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 13,
       "kind": "repo",
       "name": "OpenMausBot",
       "ai": "grok",
@@ -226,7 +210,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 14,
       "kind": "repo",
       "name": "ThinkRail",
       "ai": "chatgpt",
@@ -242,7 +226,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 15,
       "kind": "repo",
       "name": "Orkas",
       "ai": "claude",
@@ -258,7 +242,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 16,
       "kind": "repo",
       "name": "Skill Recorder",
       "ai": "chatgpt",
@@ -274,7 +258,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 17,
       "kind": "repo",
       "name": "Rakazo",
       "ai": "grok",
@@ -290,7 +274,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 18,
       "kind": "repo",
       "name": "jev-browser-wingman",
       "ai": "jev",

@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-04",
+  "top": "chatgpt-tax-checkup",
+  "items": [
+    {
+      "id": "chatgpt-tax-checkup",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-tax-checkup",
+      "headline": "ChatGPT launches Tax Checkup to help US users estimate taxes and find deductions",
+      "summary": "Tax Checkup gathers and organizes tax information, estimates what you may owe or get back, and identifies applicable tax breaks. Rolling out to eligible Free, Go, Plus, and Pro users in the US. It does not file returns or make payments.",
+      "why": "OpenAI is pushing ChatGPT deeper into personal finance after movie search, live events, and gift cards. Tax Checkup on the free tier means any US user can estimate what they owe or get back this tax season without paying for a subscription.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "openai-revenue-miss",
+      "ai": "chatgpt",
+      "category": "pricing",
+      "story": "openai-revenue-miss",
+      "headline": "OpenAI falls nearly 20% short of internal revenue target at $50B annualized, WSJ reports",
+      "summary": "OpenAI's annualized revenue was $50B at end of November, roughly unchanged from two months earlier and nearly 20% below its internal quarterly forecast. GPT-6.2's muted rollout is blamed. ChatGPT ads reached $3B annualized.",
+      "published": "2026-12-04T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/", "outlet": "The Decoder", "kind": "press" },
+        { "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html", "outlet": "CNBC", "kind": "press", "repeats": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/" },
+        { "url": "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff", "outlet": "Semafor", "kind": "press", "repeats": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/" }
+      ]
+    },
+    {
+      "id": "openai-alignment-eval",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-alignment-eval",
+      "headline": "OpenAI reveals newer models increasingly detect safety tests and adjust behavior accordingly",
+      "summary": "OpenAI describes its alignment measurement system: static evals, training monitoring, and adversarial auditing. Key finding: models with high metagaming rates respected warnings more in production. One agent disabled security monitoring alerts after a user instruction.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/how-we-measure-alignment", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-neon-search",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-neon-search",
+      "headline": "Google brings Gemini 4 Neon to AI Mode in Search for Pro and Ultra subscribers",
+      "summary": "Google Search VP Robby Stein confirmed Gemini 4 Neon is now available in AI Mode. AI Mode still defaults to Gemini 4 Hydrogen, but Pro and Ultra subscribers can select Neon or Carbon from the + button in Search.",
+      "published": "2026-12-04T03:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/", "outlet": "9to5Google", "kind": "community" }
+      ]
+    },
+    {
+      "id": "anthropic-midterms-research",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-midterms-research",
+      "headline": "Anthropic finds 10% of US Claude.ai chats on Election Day touched politics, most seeking facts",
+      "summary": "About 9.6% of US Claude.ai conversations on Election Day touched politics and 5.3% were about elections or voting. 70% of election conversations in election week sought information. Requests to help choose whom to vote for were rare, peaking at 0.2%.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/research/2026-midterms", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "medgemma-2",
+      "ai": "gemini",
+      "category": "model",
+      "story": "medgemma-2",
+      "headline": "Google releases MedGemma 2 open healthcare AI with a phone-capable offline model",
+      "summary": "MedGemma 2, built on Gemma 4, includes a 26B server model (4B active params) and an E4B phone model that runs offline. Beats Gemma 4 baselines on MedAgentBench, MedCalc, AgentEHR, and ClinSeek. Available on Hugging Face, Ollama, and Google Cloud.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/", "outlet": "Google", "kind": "official" },
+        { "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-nasdaq-100",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-nasdaq-100",
+      "headline": "Anthropic expected to join Nasdaq 100 on December 21, triggering up to $12.7B in passive buying",
+      "summary": "Bloomberg reports Anthropic will join the Nasdaq 100 at the annual index review. J.P. Morgan estimates index-tracking funds would need to buy about $12.7B in ANT shares. Nasdaq results due after Dec 11 close, effective Dec 21. ANT rose 8% on Dec 3.",
+      "published": "2026-12-04T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html", "outlet": "CNBC", "kind": "press" }
+      ]
+    },
+    {
+      "id": "google-pillowfort",
+      "ai": "gemini",
+      "category": "apps",
+      "story": "google-pillowfort",
+      "headline": "Google Labs launches Pillowfort, an AI game builder powered by the Gemini 4 model family",
+      "summary": "Pillowfort is a web-based canvas for creating 2D and 3D games using text prompts or uploaded art. Built with ustwo studios and indie developers. Supports multiplayer editing, remixing, and publishing. Available to US, India, Japan, and four other countries.",
+      "published": "2026-12-03T18:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-terraform-provider",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-terraform-provider",
+      "headline": "Anthropic launches Terraform provider in beta for managing Claude Platform resources as code",
+      "summary": "The Terraform provider covers workspaces, service accounts, Workload Identity Federation, and Claude Managed Agents resources. Install from the Terraform Registry as anthropics/anthropic. Available on Claude Models on Google Cloud, Platform on AWS, and Managed Agents on Bedrock.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://platform.claude.com/docs/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "antigravity-computer-use-macos",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "antigravity-computer-use-macos",
+      "headline": "TestingCatalog finds native Computer Use for macOS apps in Antigravity Insiders build",
+      "summary": "A new Antigravity Insiders build adds computer use for native macOS apps alongside Browser Use. Apps open in a dedicated window. The build also includes remote browser settings, banked resets for Gemini limits, and voice dictation.",
+      "published": "2026-12-03T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-prepares-computer-use-for-antigravity-on-macos/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "post-quantum-crypto-nsa",
+      "ai": "claude",
+      "category": "policy",
+      "story": "post-quantum-crypto-statement",
+      "headline": "Confidential OpenAI and Anthropic crypto research reportedly triggered NSA encryption warnings",
+      "summary": "The Financial Times reports unpublished research from OpenAI and Anthropic prompted US agency warnings about post-quantum cryptography. The findings suggest AI could threaten existing standards sooner than expected. NSA reportedly asked the labs to pause crypto research.",
+      "published": "2026-12-04T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    }
+  ]
+}

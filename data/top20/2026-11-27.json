@@ -114,16 +114,6 @@
     {
       "rank": 12,
       "kind": "repo",
-      "name": "DeepTutor",
-      "ai": "chatgpt",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "oneliner": "Lifelong personalized tutoring agent that adapts to each student over time.",
-      "why": "64K stars. Research-backed AI tutoring from HKU Data Science Lab.",
-      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
-    },
-    {
-      "rank": 13,
-      "kind": "repo",
       "name": "Lightpanda Browser",
       "ai": "chatgpt",
       "url": "https://github.com/lightpanda-io/browser",
@@ -132,7 +122,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 14,
+      "rank": 13,
       "kind": "repo",
       "name": "Knowledge Work Plugins",
       "ai": "claude",
@@ -142,7 +132,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 15,
+      "rank": 14,
       "kind": "repo",
       "name": "OpenMausBot",
       "ai": "grok",
@@ -152,7 +142,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 16,
+      "rank": 15,
       "kind": "repo",
       "name": "SkillSpector",
       "ai": "claude",
@@ -162,7 +152,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 17,
+      "rank": 16,
       "kind": "repo",
       "name": "stitch-skills",
       "ai": "gemini",
@@ -172,7 +162,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 18,
+      "rank": 17,
       "kind": "repo",
       "name": "ThinkRail",
       "ai": "chatgpt",
@@ -182,7 +172,7 @@
       "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 19,
+      "rank": 18,
       "kind": "repo",
       "name": "fast-anything",
       "ai": "claude",
@@ -192,7 +182,7 @@
       "sources": [{ "url": "https://github.com/trending", "outlet": "GitHub trending", "kind": "community" }]
     },
     {
-      "rank": 20,
+      "rank": 19,
       "kind": "repo",
       "name": "opengame",
       "ai": "claude",

@@ -109,7 +109,7 @@
   },
   "pbakaus/impeccable": {
     "repo": "pbakaus/impeccable",
-    "checked": "2026-11-22",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -117,7 +117,7 @@
         "source": "public-page",
         "url": "https://github.com/pbakaus/impeccable/security/advisories",
         "count": 0,
-        "latestRelease": "0.1.28",
+        "latestRelease": "0.1.37",
         "items": []
       },
       "searches": {
@@ -140,25 +140,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "pbakaus/impeccable",
-        "stars": 114762,
-        "forks": 6839,
-        "watchers": 219,
-        "openIssues": 75,
+        "stars": 121856,
+        "forks": 7372,
+        "watchers": 226,
+        "openIssues": 67,
         "hasIssues": true,
-        "contributors": 67,
-        "commits": 3795,
+        "contributors": 70,
+        "commits": 4474,
         "created": "2025-11-16",
-        "pushed": "2026-11-18",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 372,
+        "ageDays": 384,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "thedotmack/claude-mem": {
     "repo": "thedotmack/claude-mem",
-    "checked": "2026-11-22",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -166,7 +165,7 @@
         "source": "public-page",
         "url": "https://github.com/thedotmack/claude-mem/security/advisories",
         "count": 0,
-        "latestRelease": "16.0.3",
+        "latestRelease": "17.2.2",
         "items": []
       },
       "searches": {
@@ -206,17 +205,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "thedotmack/claude-mem",
-        "stars": 118942,
-        "forks": 10339,
-        "watchers": 364,
-        "openIssues": 79,
+        "stars": 121713,
+        "forks": 10600,
+        "watchers": 369,
+        "openIssues": 97,
         "hasIssues": true,
-        "contributors": 399,
-        "commits": 4864,
+        "contributors": 438,
+        "commits": 5224,
         "created": "2025-08-31",
-        "pushed": "2026-11-21",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 449,
+        "ageDays": 461,
         "flags": []
       }
     },
@@ -227,12 +226,11 @@
       "reasons": [
         "3 report(s) to read"
       ]
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "cathrynlavery/diagram-design": {
     "repo": "cathrynlavery/diagram-design",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -263,17 +261,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "cathrynlavery/diagram-design",
-        "stars": 74208,
-        "forks": 4989,
-        "watchers": 165,
-        "openIssues": 33,
+        "stars": 78987,
+        "forks": 5530,
+        "watchers": 179,
+        "openIssues": 39,
         "hasIssues": true,
-        "contributors": 86,
-        "commits": 499,
+        "contributors": 89,
+        "commits": 521,
         "created": "2026-04-16",
-        "pushed": "2026-11-26",
+        "pushed": "2026-12-01",
         "archived": false,
-        "ageDays": 226,
+        "ageDays": 233,
         "flags": []
       }
     },
@@ -471,7 +469,7 @@
   },
   "morluto/rea": {
     "repo": "morluto/rea",
-    "checked": "2026-11-22",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -479,7 +477,7 @@
         "source": "public-page",
         "url": "https://github.com/morluto/rea/security/advisories",
         "count": 0,
-        "latestRelease": "6.10.1",
+        "latestRelease": "7.0.0",
         "items": []
       },
       "searches": {
@@ -490,7 +488,7 @@
           "morluto/rea malware",
           "morluto/rea scam"
         ],
-        "results": 19,
+        "results": 20,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -502,17 +500,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "morluto/rea",
-        "stars": 473440,
-        "forks": 115506,
-        "watchers": 1776,
-        "openIssues": 1324,
+        "stars": 489138,
+        "forks": 118235,
+        "watchers": 1822,
+        "openIssues": 1196,
         "hasIssues": true,
-        "contributors": 465,
-        "commits": 9556,
+        "contributors": 502,
+        "commits": 12071,
         "created": "2026-04-14",
-        "pushed": "2026-11-22",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 223,
+        "ageDays": 235,
         "flags": []
       }
     },
@@ -523,8 +521,7 @@
       "reasons": [
         "6 report(s) to read"
       ]
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "ayghri/i-have-adhd": {
     "repo": "ayghri/i-have-adhd",
@@ -791,7 +788,7 @@
   },
   "stablyai/orca": {
     "repo": "stablyai/orca",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -799,7 +796,7 @@
         "source": "public-page",
         "url": "https://github.com/stablyai/orca/security/advisories",
         "count": 0,
-        "latestRelease": "1.4.280",
+        "latestRelease": "1.4.290",
         "items": []
       },
       "searches": {
@@ -822,17 +819,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "stablyai/orca",
-        "stars": 141683,
-        "forks": 9068,
-        "watchers": 176,
-        "openIssues": 9304,
+        "stars": 155715,
+        "forks": 9997,
+        "watchers": 186,
+        "openIssues": 9469,
         "hasIssues": true,
-        "contributors": 1128,
-        "commits": 25520,
+        "contributors": 1223,
+        "commits": 28139,
         "created": "2026-03-17",
-        "pushed": "2026-11-27",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 256,
+        "ageDays": 263,
         "flags": []
       }
     }
@@ -936,7 +933,7 @@
   },
   "HKUDS/CLI-Anything": {
     "repo": "HKUDS/CLI-Anything",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -967,17 +964,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/CLI-Anything",
-        "stars": 66690,
-        "forks": 6099,
-        "watchers": 236,
-        "openIssues": 332,
+        "stars": 70850,
+        "forks": 6672,
+        "watchers": 251,
+        "openIssues": 386,
         "hasIssues": true,
         "contributors": 116,
         "commits": 893,
         "created": "2026-03-08",
         "pushed": "2026-09-22",
         "archived": false,
-        "ageDays": 265,
+        "ageDays": 272,
         "flags": []
       }
     }
@@ -1332,7 +1329,7 @@
   },
   "anomalyco/opencode": {
     "repo": "anomalyco/opencode",
-    "checked": "2026-11-22",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1340,7 +1337,7 @@
         "source": "public-page",
         "url": "https://github.com/anomalyco/opencode/security/advisories",
         "count": 3,
-        "latestRelease": "1.19.6",
+        "latestRelease": "2.4.4",
         "items": [
           {
             "ghsa": "GHSA-632h-h47v-g4x4",
@@ -1351,7 +1348,7 @@
             "patched": "1.18.22",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.6"
+            "latestPublished": "2.4.4"
           },
           {
             "ghsa": "GHSA-c83v-7274-4vgp",
@@ -1362,7 +1359,7 @@
             "patched": "1.1.10",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.6"
+            "latestPublished": "2.4.4"
           },
           {
             "ghsa": "GHSA-vxw4-wv6m-9hhh",
@@ -1373,7 +1370,7 @@
             "patched": "1.0.216",
             "openPackages": [],
             "status": "patched",
-            "latestPublished": "1.19.6"
+            "latestPublished": "2.4.4"
           }
         ]
       },
@@ -1397,21 +1394,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "anomalyco/opencode",
-        "stars": 228503,
-        "forks": 31047,
-        "watchers": 878,
-        "openIssues": 4065,
+        "stars": 230994,
+        "forks": 31560,
+        "watchers": 879,
+        "openIssues": 4163,
         "hasIssues": true,
-        "contributors": 1099,
-        "commits": 23137,
+        "contributors": 1127,
+        "commits": 24002,
         "created": "2025-04-30",
-        "pushed": "2026-11-22",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 572,
+        "ageDays": 584,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "ruvnet/ruflo": {
     "repo": "ruvnet/ruflo",
@@ -1854,7 +1850,7 @@
   },
   "anthropics/knowledge-work-plugins": {
     "repo": "anthropics/knowledge-work-plugins",
-    "checked": "2026-11-29",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1885,17 +1881,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "anthropics/knowledge-work-plugins",
-        "stars": 37293,
-        "forks": 4150,
-        "watchers": 234,
-        "openIssues": 177,
+        "stars": 37603,
+        "forks": 4191,
+        "watchers": 237,
+        "openIssues": 188,
         "hasIssues": true,
-        "contributors": 28,
-        "commits": 1153,
+        "contributors": 29,
+        "commits": 1158,
         "created": "2026-01-23",
-        "pushed": "2026-11-23",
+        "pushed": "2026-12-03",
         "archived": false,
-        "ageDays": 311,
+        "ageDays": 316,
         "flags": []
       }
     }
@@ -1950,7 +1946,7 @@
   },
   "google-gemini/gemini-cli": {
     "repo": "google-gemini/gemini-cli",
-    "checked": "2026-11-29",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -1958,7 +1954,7 @@
         "source": "public-page",
         "url": "https://github.com/google-gemini/gemini-cli/security/advisories",
         "count": 0,
-        "latestRelease": "0.71.1",
+        "latestRelease": "0.72.0",
         "items": []
       },
       "searches": {
@@ -1981,32 +1977,34 @@
       "activity": {
         "source": "public-page",
         "canonical": "google-gemini/gemini-cli",
-        "stars": 109354,
-        "forks": 15038,
+        "stars": 109592,
+        "forks": 15078,
         "watchers": 579,
-        "openIssues": 768,
+        "openIssues": 793,
         "hasIssues": true,
-        "contributors": 701,
-        "commits": 6648,
+        "contributors": 703,
+        "commits": 6651,
         "created": "2025-04-17",
-        "pushed": "2026-11-25",
+        "pushed": "2026-12-02",
         "archived": false,
-        "ageDays": 592,
+        "ageDays": 597,
         "flags": []
       }
     }
   },
   "HKUDS/DeepTutor": {
     "repo": "HKUDS/DeepTutor",
-    "checked": "2026-11-29",
-    "verdict": "PASS",
-    "reasons": [],
+    "checked": "2026-12-04",
+    "verdict": "FAIL",
+    "reasons": [
+      "1 open CVE(s) found by search: CVE-2026-142227 low (unpatched)"
+    ],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/HKUDS/DeepTutor/security/advisories",
         "count": 0,
-        "latestRelease": "1.7.4",
+        "latestRelease": "1.7.5",
         "items": []
       },
       "searches": {
@@ -2017,36 +2015,53 @@
           "HKUDS/DeepTutor malware",
           "HKUDS/DeepTutor scam"
         ],
-        "results": 0,
+        "results": 4,
         "errors": 0,
-        "hits": [],
+        "hits": [
+          {
+            "query": "HKUDS/DeepTutor CVE database",
+            "title": "NVD - CVE-2026-142227",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142227",
+            "published": "2026-12-02",
+            "matched": "CVE-2026-142227",
+            "kind": "cve-record"
+          }
+        ],
         "fallbacks": 4,
         "nvd": {
-          "results": 0
+          "results": 1
         },
-        "cves": []
+        "cves": [
+          {
+            "id": "CVE-2026-142227",
+            "ghsa": "GHSA-2m89-jg66-57h6",
+            "severity": "low",
+            "fix": null,
+            "status": "unpatched"
+          }
+        ]
       },
       "activity": {
         "source": "public-page",
         "canonical": "HKUDS/DeepTutor",
-        "stars": 64167,
-        "forks": 7741,
-        "watchers": 235,
-        "openIssues": 532,
+        "stars": 65557,
+        "forks": 7883,
+        "watchers": 236,
+        "openIssues": 401,
         "hasIssues": true,
-        "contributors": 332,
-        "commits": 4127,
+        "contributors": 390,
+        "commits": 4734,
         "created": "2025-12-28",
-        "pushed": "2026-11-28",
+        "pushed": "2026-12-03",
         "archived": false,
-        "ageDays": 337,
+        "ageDays": 342,
         "flags": []
       }
     }
   },
   "TauricResearch/TradingAgents": {
     "repo": "TauricResearch/TradingAgents",
-    "checked": "2026-11-29",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2077,17 +2092,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "TauricResearch/TradingAgents",
-        "stars": 124087,
-        "forks": 23745,
-        "watchers": 923,
-        "openIssues": 169,
+        "stars": 124778,
+        "forks": 23853,
+        "watchers": 925,
+        "openIssues": 165,
         "hasIssues": true,
         "contributors": 24,
         "commits": 519,
         "created": "2024-12-28",
         "pushed": "2026-11-25",
         "archived": false,
-        "ageDays": 702,
+        "ageDays": 707,
         "flags": []
       }
     }
@@ -2190,7 +2205,7 @@
   },
   "obra/superpowers": {
     "repo": "obra/superpowers",
-    "checked": "2026-11-29",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2221,24 +2236,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "obra/superpowers",
-        "stars": 329465,
-        "forks": 29337,
-        "watchers": 1191,
-        "openIssues": 377,
+        "stars": 332611,
+        "forks": 29810,
+        "watchers": 1209,
+        "openIssues": 389,
         "hasIssues": true,
         "contributors": 66,
         "commits": 687,
         "created": "2025-10-09",
         "pushed": "2026-11-03",
         "archived": false,
-        "ageDays": 417,
+        "ageDays": 422,
         "flags": []
       }
     }
   },
   "milind-soni/OpenMausBot": {
     "repo": "milind-soni/OpenMausBot",
-    "checked": "2026-11-29",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2246,7 +2261,7 @@
         "source": "public-page",
         "url": "https://github.com/milind-soni/OpenMausBot/security/advisories",
         "count": 0,
-        "latestRelease": "0.1.187",
+        "latestRelease": "0.1.194",
         "items": []
       },
       "searches": {
@@ -2269,17 +2284,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "milind-soni/OpenMausBot",
-        "stars": 28950,
-        "forks": 4117,
-        "watchers": 70,
-        "openIssues": 1408,
+        "stars": 30483,
+        "forks": 4347,
+        "watchers": 72,
+        "openIssues": 1367,
         "hasIssues": true,
-        "contributors": 334,
-        "commits": 14633,
+        "contributors": 363,
+        "commits": 15954,
         "created": "2026-08-11",
-        "pushed": "2026-11-29",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 111,
+        "ageDays": 116,
         "flags": []
       }
     }
@@ -2815,7 +2830,7 @@
   },
   "mvanhorn/last30days-skill": {
     "repo": "mvanhorn/last30days-skill",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2823,7 +2838,7 @@
         "source": "public-page",
         "url": "https://github.com/mvanhorn/last30days-skill/security/advisories",
         "count": 0,
-        "latestRelease": "4.8.0",
+        "latestRelease": "4.9.0",
         "items": []
       },
       "searches": {
@@ -2846,35 +2861,79 @@
       "activity": {
         "source": "public-page",
         "canonical": "mvanhorn/last30days-skill",
-        "stars": 76102,
-        "forks": 6746,
-        "watchers": 230,
-        "openIssues": 18,
+        "stars": 80527,
+        "forks": 7470,
+        "watchers": 243,
+        "openIssues": 41,
         "hasIssues": true,
-        "contributors": 205,
-        "commits": 1655,
+        "contributors": 220,
+        "commits": 1721,
         "created": "2026-01-23",
-        "pushed": "2026-11-27",
+        "pushed": "2026-12-02",
         "archived": false,
-        "ageDays": 309,
+        "ageDays": 316,
         "flags": []
       }
     }
   },
   "elementalsouls/Claude-BugHunter": {
     "repo": "elementalsouls/Claude-BugHunter",
-    "checked": "2026-11-27",
-    "verdict": "REVIEW",
+    "checked": "2026-12-04",
+    "verdict": "FAIL",
     "reasons": [
-      "1 advisory(ies) fixed by a commit or pull request that public pages can't trace to a release: GHSA-9583-mjmp-hpcj"
+      "4 open advisory(ies): GHSA-4wf7-g5hc-fwv5 moderate (unpatched), GHSA-pmmw-qpcm-xcgj high (unpatched), GHSA-vf2h-gj32-wqpj moderate (unpatched), GHSA-7r2g-4cwq-g66g low (unpatched)"
     ],
     "checks": {
       "advisories": {
         "source": "public-page",
         "url": "https://github.com/elementalsouls/Claude-BugHunter/security/advisories",
-        "count": 1,
+        "count": 5,
         "latestRelease": "2.1.0",
         "items": [
+          {
+            "ghsa": "GHSA-4wf7-g5hc-fwv5",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-29",
+            "summary": "OSINT dashboard scan API accepts requests with any Host and Origin and returns the secrets it finds",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.1.0"
+          },
+          {
+            "ghsa": "GHSA-pmmw-qpcm-xcgj",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-29",
+            "summary": "Engine probe commands run shell commands planted in a tested site's URLs",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.1.0"
+          },
+          {
+            "ghsa": "GHSA-vf2h-gj32-wqpj",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-29",
+            "summary": "dashboard.py: missing authentication and no Host-header validation allow DNS rebinding to read arbitrary local files and exfiltrate secrets",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.1.0"
+          },
+          {
+            "ghsa": "GHSA-7r2g-4cwq-g66g",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-11-29",
+            "summary": "Skill tells agents to pip install graphql-cop, a third-party PyPI name now quarantined",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "2.1.0"
+          },
           {
             "ghsa": "GHSA-9583-mjmp-hpcj",
             "cve": null,
@@ -2908,24 +2967,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "elementalsouls/Claude-BugHunter",
-        "stars": 25354,
-        "forks": 2598,
-        "watchers": 95,
-        "openIssues": 14,
+        "stars": 35060,
+        "forks": 3464,
+        "watchers": 125,
+        "openIssues": 7,
         "hasIssues": true,
-        "contributors": 21,
-        "commits": 385,
+        "contributors": 45,
+        "commits": 444,
         "created": "2026-05-05",
-        "pushed": "2026-11-27",
+        "pushed": "2026-12-04",
         "archived": false,
-        "ageDays": 207,
+        "ageDays": 214,
         "flags": []
       }
     }
   },
   "jingyaogong/minimind": {
     "repo": "jingyaogong/minimind",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2944,7 +3003,7 @@
           "jingyaogong/minimind malware",
           "jingyaogong/minimind scam"
         ],
-        "results": 20,
+        "results": 10,
         "errors": 0,
         "hits": [],
         "fallbacks": 4,
@@ -2956,24 +3015,24 @@
       "activity": {
         "source": "public-page",
         "canonical": "jingyaogong/minimind",
-        "stars": 72031,
-        "forks": 9383,
-        "watchers": 319,
-        "openIssues": 68,
+        "stars": 75544,
+        "forks": 10045,
+        "watchers": 331,
+        "openIssues": 78,
         "hasIssues": true,
         "contributors": 30,
         "commits": 457,
         "created": "2024-07-27",
         "pushed": "2026-11-26",
         "archived": false,
-        "ageDays": 854,
+        "ageDays": 861,
         "flags": []
       }
     }
   },
   "google-labs-code/stitch-skills": {
     "repo": "google-labs-code/stitch-skills",
-    "checked": "2026-11-27",
+    "checked": "2026-12-04",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -3004,17 +3063,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "google-labs-code/stitch-skills",
-        "stars": 13449,
-        "forks": 1591,
-        "watchers": 93,
-        "openIssues": 25,
+        "stars": 16380,
+        "forks": 1892,
+        "watchers": 98,
+        "openIssues": 22,
         "hasIssues": true,
-        "contributors": 23,
-        "commits": 120,
+        "contributors": 29,
+        "commits": 156,
         "created": "2026-01-16",
-        "pushed": "2026-11-24",
+        "pushed": "2026-12-03",
         "archived": false,
-        "ageDays": 316,
+        "ageDays": 323,
         "flags": []
       }
     }
@@ -3194,6 +3253,250 @@
         "pushed": "2026-11-26",
         "archived": false,
         "ageDays": 309,
+        "flags": []
+      }
+    }
+  },
+  "VoltAgent/awesome-design-md": {
+    "repo": "VoltAgent/awesome-design-md",
+    "checked": "2026-12-04",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/VoltAgent/awesome-design-md/security/advisories",
+        "count": 0,
+        "latestRelease": null,
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "VoltAgent/awesome-design-md CVE",
+          "VoltAgent/awesome-design-md vulnerability",
+          "VoltAgent/awesome-design-md malware",
+          "VoltAgent/awesome-design-md scam"
+        ],
+        "results": 1,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "VoltAgent/awesome-design-md",
+        "stars": 132463,
+        "forks": 14553,
+        "watchers": 480,
+        "openIssues": 303,
+        "hasIssues": true,
+        "contributors": 5,
+        "commits": 71,
+        "created": "2026-03-31",
+        "pushed": "2026-12-02",
+        "archived": false,
+        "ageDays": 249,
+        "flags": []
+      }
+    }
+  },
+  "zhouxiaoka/autoclip": {
+    "repo": "zhouxiaoka/autoclip",
+    "checked": "2026-12-04",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/zhouxiaoka/autoclip/security/advisories",
+        "count": 0,
+        "latestRelease": "1.6.8",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "zhouxiaoka/autoclip CVE",
+          "zhouxiaoka/autoclip vulnerability",
+          "zhouxiaoka/autoclip malware",
+          "zhouxiaoka/autoclip scam"
+        ],
+        "results": 2,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "zhouxiaoka/autoclip",
+        "stars": 21952,
+        "forks": 3059,
+        "watchers": 61,
+        "openIssues": 34,
+        "hasIssues": true,
+        "contributors": 25,
+        "commits": 1767,
+        "created": "2025-07-08",
+        "pushed": "2026-12-04",
+        "archived": false,
+        "ageDays": 515,
+        "flags": []
+      }
+    }
+  },
+  "p-e-w/heretic": {
+    "repo": "p-e-w/heretic",
+    "checked": "2026-12-04",
+    "verdict": "REVIEW",
+    "reasons": [
+      "activity: archived"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/p-e-w/heretic/security/advisories",
+        "count": 0,
+        "latestRelease": "2.1.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "p-e-w/heretic CVE",
+          "p-e-w/heretic vulnerability",
+          "p-e-w/heretic malware",
+          "p-e-w/heretic scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "p-e-w/heretic",
+        "stars": 45402,
+        "forks": 8499,
+        "watchers": 352,
+        "openIssues": 72,
+        "hasIssues": true,
+        "contributors": 44,
+        "commits": 243,
+        "created": "2025-09-21",
+        "pushed": "2026-11-28",
+        "archived": true,
+        "ageDays": 440,
+        "flags": [
+          "archived"
+        ]
+      }
+    }
+  },
+  "yc-software/qm": {
+    "repo": "yc-software/qm",
+    "checked": "2026-12-04",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/yc-software/qm/security/advisories",
+        "count": 0,
+        "latestRelease": "0.1.12",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "yc-software/qm CVE",
+          "yc-software/qm vulnerability",
+          "yc-software/qm malware",
+          "yc-software/qm scam"
+        ],
+        "results": 14,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "yc-software/qm",
+        "stars": 16227,
+        "forks": 2018,
+        "watchers": 75,
+        "openIssues": 1162,
+        "hasIssues": true,
+        "contributors": 65,
+        "commits": 2682,
+        "created": "2026-07-29",
+        "pushed": "2026-12-04",
+        "archived": false,
+        "ageDays": 129,
+        "flags": []
+      }
+    }
+  },
+  "anthropics/formal-math": {
+    "repo": "anthropics/formal-math",
+    "checked": "2026-12-04",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/anthropics/formal-math/security/advisories",
+        "count": 0,
+        "latestRelease": "1.0.0",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "anthropics/formal-math CVE",
+          "anthropics/formal-math vulnerability",
+          "anthropics/formal-math malware",
+          "anthropics/formal-math scam"
+        ],
+        "results": 11,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "anthropics/formal-math",
+        "stars": 1853,
+        "forks": 240,
+        "watchers": 109,
+        "openIssues": 37,
+        "hasIssues": true,
+        "contributors": 10,
+        "commits": 41,
+        "created": "2026-08-06",
+        "pushed": "2026-12-02",
+        "archived": false,
+        "ageDays": 121,
         "flags": []
       }
     }

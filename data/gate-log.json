@@ -153,7 +153,8 @@
         "ageDays": 384,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "thedotmack/claude-mem": {
     "repo": "thedotmack/claude-mem",
@@ -226,7 +227,8 @@
       "reasons": [
         "3 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "cathrynlavery/diagram-design": {
     "repo": "cathrynlavery/diagram-design",
@@ -282,7 +284,8 @@
       "reasons": [
         "1 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "storytold/photocraft": {
     "repo": "storytold/photocraft",
@@ -409,7 +412,8 @@
       "reasons": [
         "2 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "earthtojake/text-to-cad": {
     "repo": "earthtojake/text-to-cad",
@@ -465,7 +469,8 @@
       "reasons": [
         "2 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "morluto/rea": {
     "repo": "morluto/rea",
@@ -521,7 +526,8 @@
       "reasons": [
         "6 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "ayghri/i-have-adhd": {
     "repo": "ayghri/i-have-adhd",
@@ -577,7 +583,8 @@
       "reasons": [
         "1 report(s) to read"
       ]
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "wanderingstan/vibeconf-app": {
     "repo": "wanderingstan/vibeconf-app",
@@ -625,7 +632,8 @@
         "ageDays": 131,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "coderexpert123/jev-browser-wingman": {
     "repo": "coderexpert123/jev-browser-wingman",
@@ -674,7 +682,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-27"
+    "rechecked": "2026-12-05"
   },
   "openai/math": {
     "repo": "openai/math",
@@ -784,7 +792,8 @@
         "ageDays": 373,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "stablyai/orca": {
     "repo": "stablyai/orca",
@@ -832,11 +841,12 @@
         "ageDays": 263,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "debpalash/VoiceStudio": {
     "repo": "debpalash/VoiceStudio",
-    "checked": "2026-11-17",
+    "checked": "2026-12-05",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -867,21 +877,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "debpalash/VoiceStudio",
-        "stars": 112363,
-        "forks": 12466,
-        "watchers": 368,
-        "openIssues": 42,
+        "stars": 123247,
+        "forks": 13803,
+        "watchers": 391,
+        "openIssues": 17,
         "hasIssues": true,
-        "contributors": 168,
-        "commits": 8164,
+        "contributors": 177,
+        "commits": 8708,
         "created": "2026-04-09",
-        "pushed": "2026-11-16",
+        "pushed": "2026-12-05",
         "archived": false,
-        "ageDays": 223,
+        "ageDays": 241,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "K-Dense-AI/scientific-agent-skills": {
     "repo": "K-Dense-AI/scientific-agent-skills",
@@ -929,7 +938,8 @@
         "ageDays": 405,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "HKUDS/CLI-Anything": {
     "repo": "HKUDS/CLI-Anything",
@@ -977,11 +987,12 @@
         "ageDays": 272,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "heygen-com/hyperframes": {
     "repo": "heygen-com/hyperframes",
-    "checked": "2026-11-17",
+    "checked": "2026-12-05",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -989,7 +1000,7 @@
         "source": "public-page",
         "url": "https://github.com/heygen-com/hyperframes/security/advisories",
         "count": 0,
-        "latestRelease": "0.9.61",
+        "latestRelease": "0.10.15",
         "items": []
       },
       "searches": {
@@ -1012,21 +1023,20 @@
       "activity": {
         "source": "public-page",
         "canonical": "heygen-com/hyperframes",
-        "stars": 85610,
-        "forks": 7934,
-        "watchers": 203,
-        "openIssues": 299,
+        "stars": 96077,
+        "forks": 9103,
+        "watchers": 219,
+        "openIssues": 338,
         "hasIssues": true,
-        "contributors": 180,
-        "commits": 7439,
+        "contributors": 191,
+        "commits": 8598,
         "created": "2026-03-10",
-        "pushed": "2026-11-17",
+        "pushed": "2026-12-05",
         "archived": false,
-        "ageDays": 253,
+        "ageDays": 271,
         "flags": []
       }
-    },
-    "rechecked": "2026-11-27"
+    }
   },
   "xerj-org/xerj": {
     "repo": "xerj-org/xerj",
@@ -1074,7 +1084,8 @@
         "ageDays": 151,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "mksglu/context-mode": {
     "repo": "mksglu/context-mode",
@@ -1122,7 +1133,8 @@
         "ageDays": 278,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "MadsLorentzen/ai-job-search": {
     "repo": "MadsLorentzen/ai-job-search",
@@ -1407,7 +1419,8 @@
         "ageDays": 584,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "ruvnet/ruflo": {
     "repo": "ruvnet/ruflo",
@@ -1650,7 +1663,7 @@
         "flags": []
       }
     },
-    "rechecked": "2026-11-27"
+    "rechecked": "2026-12-05"
   },
   "android/skills": {
     "repo": "android/skills",
@@ -1698,7 +1711,8 @@
         "ageDays": 257,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "cloudflare/security-audit-skill": {
     "repo": "cloudflare/security-audit-skill",
@@ -1798,7 +1812,8 @@
         "ageDays": 145,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "NVIDIA/SkillSpector": {
     "repo": "NVIDIA/SkillSpector",
@@ -1846,7 +1861,8 @@
         "ageDays": 254,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "anthropics/knowledge-work-plugins": {
     "repo": "anthropics/knowledge-work-plugins",
@@ -1894,7 +1910,8 @@
         "ageDays": 316,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "microsoft/skill-recorder": {
     "repo": "microsoft/skill-recorder",
@@ -1942,7 +1959,8 @@
         "ageDays": 124,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "google-gemini/gemini-cli": {
     "repo": "google-gemini/gemini-cli",
@@ -1990,7 +2008,8 @@
         "ageDays": 597,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "HKUDS/DeepTutor": {
     "repo": "HKUDS/DeepTutor",
@@ -2105,7 +2124,8 @@
         "ageDays": 707,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "makecindy/cindy": {
     "repo": "makecindy/cindy",
@@ -2249,7 +2269,8 @@
         "ageDays": 422,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "milind-soni/OpenMausBot": {
     "repo": "milind-soni/OpenMausBot",
@@ -2297,7 +2318,8 @@
         "ageDays": 116,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "lightpanda-io/browser": {
     "repo": "lightpanda-io/browser",
@@ -2478,7 +2500,8 @@
         "ageDays": 1390,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "Orkas-AI/Orkas": {
     "repo": "Orkas-AI/Orkas",
@@ -2526,7 +2549,8 @@
         "ageDays": 213,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "Donchitos/Claude-Code-Game-Studios": {
     "repo": "Donchitos/Claude-Code-Game-Studios",
@@ -2634,7 +2658,7 @@
   },
   "Alishahryar1/free-claude-code": {
     "repo": "Alishahryar1/free-claude-code",
-    "checked": "2026-11-27",
+    "checked": "2026-12-05",
     "verdict": "PASS",
     "reasons": [],
     "checks": {
@@ -2642,7 +2666,7 @@
         "source": "public-page",
         "url": "https://github.com/Alishahryar1/free-claude-code/security/advisories",
         "count": 0,
-        "latestRelease": "6.19.58",
+        "latestRelease": "6.19.71",
         "items": []
       },
       "searches": {
@@ -2665,17 +2689,17 @@
       "activity": {
         "source": "public-page",
         "canonical": "Alishahryar1/free-claude-code",
-        "stars": 73422,
-        "forks": 11422,
-        "watchers": 485,
-        "openIssues": 437,
+        "stars": 76904,
+        "forks": 11985,
+        "watchers": 505,
+        "openIssues": 457,
         "hasIssues": true,
         "contributors": 58,
-        "commits": 1301,
+        "commits": 1315,
         "created": "2026-01-28",
-        "pushed": "2026-11-27",
+        "pushed": "2026-12-03",
         "archived": false,
-        "ageDays": 304,
+        "ageDays": 312,
         "flags": []
       }
     }
@@ -2778,7 +2802,8 @@
         "ageDays": 96,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "EmilianoVeron/jev-skill": {
     "repo": "EmilianoVeron/jev-skill",
@@ -2826,7 +2851,8 @@
         "ageDays": 70,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "mvanhorn/last30days-skill": {
     "repo": "mvanhorn/last30days-skill",
@@ -2874,7 +2900,8 @@
         "ageDays": 316,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "elementalsouls/Claude-BugHunter": {
     "repo": "elementalsouls/Claude-BugHunter",
@@ -3028,7 +3055,8 @@
         "ageDays": 861,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "google-labs-code/stitch-skills": {
     "repo": "google-labs-code/stitch-skills",
@@ -3076,7 +3104,8 @@
         "ageDays": 323,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "EL4CTEO/fast-anything": {
     "repo": "EL4CTEO/fast-anything",
@@ -3124,7 +3153,8 @@
         "ageDays": 7,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "nexu-io/opengame": {
     "repo": "nexu-io/opengame",
@@ -3172,7 +3202,8 @@
         "ageDays": 3,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "cursor/plugins": {
     "repo": "cursor/plugins",
@@ -3303,7 +3334,8 @@
         "ageDays": 249,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "zhouxiaoka/autoclip": {
     "repo": "zhouxiaoka/autoclip",
@@ -3351,7 +3383,8 @@
         "ageDays": 515,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "p-e-w/heretic": {
     "repo": "p-e-w/heretic",
@@ -3451,7 +3484,8 @@
         "ageDays": 129,
         "flags": []
       }
-    }
+    },
+    "rechecked": "2026-12-05"
   },
   "anthropics/formal-math": {
     "repo": "anthropics/formal-math",
@@ -3497,6 +3531,840 @@
         "pushed": "2026-12-02",
         "archived": false,
         "ageDays": 121,
+        "flags": []
+      }
+    },
+    "rechecked": "2026-12-05"
+  },
+  "Niko1221/Strata": {
+    "repo": "Niko1221/Strata",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/Niko1221/Strata/security/advisories",
+        "count": 0,
+        "latestRelease": "0.2.28",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "Niko1221/Strata CVE",
+          "Niko1221/Strata vulnerability",
+          "Niko1221/Strata malware",
+          "Niko1221/Strata scam"
+        ],
+        "results": 14,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "Niko1221/Strata",
+        "stars": 51506,
+        "forks": 5910,
+        "watchers": 236,
+        "openIssues": 2096,
+        "hasIssues": true,
+        "contributors": 446,
+        "commits": 10801,
+        "created": "2026-09-24",
+        "pushed": "2026-12-05",
+        "archived": false,
+        "ageDays": 73,
+        "flags": []
+      }
+    }
+  },
+  "thesysdev/openui": {
+    "repo": "thesysdev/openui",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/thesysdev/openui/security/advisories",
+        "count": 0,
+        "latestRelease": "1.2.1",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "thesysdev/openui CVE",
+          "thesysdev/openui vulnerability",
+          "thesysdev/openui malware",
+          "thesysdev/openui scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "thesysdev/openui",
+        "stars": 17739,
+        "forks": 1266,
+        "watchers": 55,
+        "openIssues": 227,
+        "hasIssues": true,
+        "contributors": 67,
+        "commits": 1243,
+        "created": "2024-12-02",
+        "pushed": "2026-12-05",
+        "archived": false,
+        "ageDays": 734,
+        "flags": []
+      }
+    }
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/security/advisories",
+        "count": 4,
+        "latestRelease": "1.15.0",
+        "items": [
+          {
+            "ghsa": "GHSA-5hw5-4q87-m6x9",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-10-22",
+            "summary": "MCP roots bypass via extension-rewritten symlink output path",
+            "patched": "1.5.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "1.15.0"
+          },
+          {
+            "ghsa": "GHSA-xfxg-8r4q-wj4v",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-10-22",
+            "summary": "Service-worker initiated fetches bypass chrome-devtools-mcp global URL allowlist/blocklist",
+            "patched": "1.4.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "1.15.0"
+          },
+          {
+            "ghsa": "GHSA-3pvj-jv98-qhjq",
+            "cve": "CVE-2026-53765",
+            "severity": "moderate",
+            "published": "2026-06-15",
+            "summary": "daemon.pid write follows symlinks in /tmp fallback runtime directory",
+            "patched": "1.1.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "1.15.0"
+          },
+          {
+            "ghsa": "GHSA-8qf9-62x2-82pp",
+            "cve": "CVE-2026-53766",
+            "severity": "moderate",
+            "published": "2026-06-16",
+            "summary": "validatePath() does not canonicalize symlinks before enforcing roots",
+            "patched": "1.1.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "1.15.0"
+          }
+        ]
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "ChromeDevTools/chrome-devtools-mcp CVE",
+          "ChromeDevTools/chrome-devtools-mcp vulnerability",
+          "ChromeDevTools/chrome-devtools-mcp malware",
+          "ChromeDevTools/chrome-devtools-mcp scam"
+        ],
+        "results": 2,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": 60799,
+        "forks": 4968,
+        "watchers": 254,
+        "openIssues": 77,
+        "hasIssues": true,
+        "contributors": 193,
+        "commits": 1760,
+        "created": "2025-09-11",
+        "pushed": "2026-12-03",
+        "archived": false,
+        "ageDays": 451,
+        "flags": []
+      }
+    }
+  },
+  "tt-a1i/archify": {
+    "repo": "tt-a1i/archify",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/tt-a1i/archify/security/advisories",
+        "count": 0,
+        "latestRelease": "3.3.4",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "tt-a1i/archify CVE",
+          "tt-a1i/archify vulnerability",
+          "tt-a1i/archify malware",
+          "tt-a1i/archify scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "tt-a1i/archify",
+        "stars": 103487,
+        "forks": 7067,
+        "watchers": 243,
+        "openIssues": 382,
+        "hasIssues": true,
+        "contributors": 107,
+        "commits": 3109,
+        "created": "2026-04-15",
+        "pushed": "2026-12-05",
+        "archived": false,
+        "ageDays": 235,
+        "flags": []
+      }
+    }
+  },
+  "affaan-m/ECC": {
+    "repo": "affaan-m/ECC",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/affaan-m/ECC/security/advisories",
+        "count": 0,
+        "latestRelease": "2.2.3",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "affaan-m/ECC CVE",
+          "affaan-m/ECC vulnerability",
+          "affaan-m/ECC malware",
+          "affaan-m/ECC scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "affaan-m/ECC",
+        "stars": 316829,
+        "forks": 46395,
+        "watchers": 1560,
+        "openIssues": 288,
+        "hasIssues": true,
+        "contributors": 543,
+        "commits": 5174,
+        "created": "2026-01-18",
+        "pushed": "2026-11-20",
+        "archived": false,
+        "ageDays": 322,
+        "flags": []
+      }
+    }
+  },
+  "BaaRai/ARTEX": {
+    "repo": "BaaRai/ARTEX",
+    "checked": "2026-12-05",
+    "verdict": "FAIL",
+    "reasons": [
+      "3 open advisory(ies): GHSA-wmcc-wqq5-h7m8 high (unpatched), GHSA-m4h4-qcv8-x4c8 high (unpatched), GHSA-7w8h-wjpx-rxc7 high (unpatched)"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/BaaRai/ARTEX/security/advisories",
+        "count": 31,
+        "latestRelease": "0.7.1",
+        "items": [
+          {
+            "ghsa": "GHSA-g68q-fv54-w5x3",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "DNS enrichment sends target hostnames outside the configured HTTP proxy path",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-cqpr-fpqr-3c8m",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Sandbox Kill and Delete can report success without proving container removal",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-4m9x-c3fg-cwjr",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Operator-approved company scope expands mutable agent-controlled inventory into sandbox egress",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-9fqx-7xv3-gj58",
+            "cve": null,
+            "severity": "critical",
+            "published": "2026-12-01",
+            "summary": "Remote Code Execution via embedded prompt in target site",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-67c6-gwmg-5crq",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "Chat bridge approval callbacks can retain a removed group member’s access during batch dispatch",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-q37j-63cc-cr7p",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "ARTEX Recording Proxy Credential Leak via Keep-Alive Cross-Host Request Forwarding",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-r7q2-923j-j8wr",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "ARTEX 0.7.0 Symlink Following in Chat Upload via Executor-Planted uploads Directory",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-39w9-f8jh-f7q7",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "SSRF in ARTEX — POST /api/llm/test",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-663x-j57m-jq83",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "IsNonPublicAddr does not treat 0.0.0.0/8 as non-public",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-3p3q-p7m9-w8f7",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Workspace write follows agent-planted symlinks (TOCTOU arbitrary file write)",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-ph8r-37v4-qqmq",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Agent tool update_finding_report overwrites reports by node ID (IDOR)",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-589f-w48h-4x53",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Target fingerprint HTTP client bypasses dial-time target gating (DNS rebinding SSRF)",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-2crf-g8wh-8794",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "Built-in `rm -rf` Intercept Rule Bypass",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-m27c-jrv3-rc79",
+            "cve": null,
+            "severity": "critical",
+            "published": "2026-12-01",
+            "summary": "Guard Layer Bypassed by `/api/tools/custom/test`",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-fcx3-hv8m-jq46",
+            "cve": null,
+            "severity": "critical",
+            "published": "2026-12-01",
+            "summary": "Shell Injection via Custom Command Tool Templates",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-fqvh-fxhq-4wxf",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Archive staging journal permits root-owned arbitrary file write",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-3vq4-8vww-6v2r",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "Asset interception block rules fail open for non-canonical IP/domain spellings",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-f7fv-h52r-8xj6",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-12-01",
+            "summary": "Intercept rules on a deferred custom tool or MCP tool never apply, because the ExecuteExtraTool call is matched on the wrapper name only",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-8g8c-cj8r-3x3m",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Three ARTEX v0.7.0 issues: local secret exposure and target-gate bypass",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-86r5-pm62-vfw2",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-12-01",
+            "summary": "record_fact: a fact declared operator_input skips the provenance check and can prove a goal",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-53wc-rf5h-fgpx",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-12-01",
+            "summary": "Planner can widen its own task scope through add_task_scope; scoped asset and lesson reads follow agent-written rows",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-3gwj-65c8-f7f3",
+            "cve": null,
+            "severity": "low",
+            "published": "2026-12-01",
+            "summary": "Intercept gate gaps: argv deny rules miss compound commands, MCP tools ungated by default, gates fail open",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-fjhc-prxm-c237",
+            "cve": null,
+            "severity": "moderate",
+            "published": "2026-11-21",
+            "summary": "Task asset scope bypass: OR expression in the asset DSL escapes the per-task scope clause",
+            "patched": "0.7.0",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-9v26-q86m-gcj3",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-21",
+            "summary": "Proxy-routed requests bypass target-gate IP pinning",
+            "patched": null,
+            "openPackages": [],
+            "status": "fix-unverified",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-prm8-vw2v-wjwh",
+            "cve": null,
+            "severity": "critical",
+            "published": "2026-12-01",
+            "summary": "Security advisory (private) — Agent shell can read server secrets and signing keys; env-scrub bypass via /proc",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-3558-cmm4-jc9h",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Argv deny/ask rules miss wrapped and compound Bash commands",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-3rm5-h777-mmhw",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-12-01",
+            "summary": "Always-allow argv denylist omits git and cmake, so an allow rule can run arbitrary code",
+            "patched": "0.7.1",
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-wmcc-wqq5-h7m8",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-21",
+            "summary": "Legacy MCP SSE transport POSTs JSON-RPC and Authorization to a server-chosen URL",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-m4h4-qcv8-x4c8",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-21",
+            "summary": "Workspace file API exposes the capture-proxy MITM CA private key under data/traffic/_ca",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-7w8h-wjpx-rxc7",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-21",
+            "summary": "Authenticated SSRF in POST /api/llm/models via caller-controlled base_url and proxy",
+            "patched": null,
+            "openPackages": [],
+            "status": "unpatched",
+            "latestPublished": "0.7.1"
+          },
+          {
+            "ghsa": "GHSA-q4j5-2wwq-gmq5",
+            "cve": null,
+            "severity": "high",
+            "published": "2026-11-05",
+            "summary": "Unauthenticated admin takeover on uninitialized instances, public exposure, and missing login rate limit",
+            "patched": null,
+            "openPackages": [],
+            "status": "patched",
+            "latestPublished": "0.7.1"
+          }
+        ]
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "BaaRai/ARTEX CVE",
+          "BaaRai/ARTEX vulnerability",
+          "BaaRai/ARTEX malware",
+          "BaaRai/ARTEX scam"
+        ],
+        "results": 12,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "BaaRai/ARTEX",
+        "stars": 32574,
+        "forks": 11649,
+        "watchers": 215,
+        "openIssues": 116,
+        "hasIssues": true,
+        "contributors": 110,
+        "commits": 2143,
+        "created": "2026-10-08",
+        "pushed": "2026-12-05",
+        "archived": false,
+        "ageDays": 59,
+        "flags": []
+      }
+    }
+  },
+  "google-research/paper-orchestra": {
+    "repo": "google-research/paper-orchestra",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [
+      "activity: 7303 stars on only 12 commit(s)"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/google-research/paper-orchestra/security/advisories",
+        "count": 0,
+        "latestRelease": null,
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "google-research/paper-orchestra CVE",
+          "google-research/paper-orchestra vulnerability",
+          "google-research/paper-orchestra malware",
+          "google-research/paper-orchestra scam"
+        ],
+        "results": 0,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "google-research/paper-orchestra",
+        "stars": 7303,
+        "forks": 896,
+        "watchers": 39,
+        "openIssues": 67,
+        "hasIssues": true,
+        "contributors": 3,
+        "commits": 12,
+        "created": "2026-05-01",
+        "pushed": "2026-12-02",
+        "archived": false,
+        "ageDays": 219,
+        "flags": [
+          "7303 stars on only 12 commit(s)"
+        ]
+      }
+    },
+    "settled": {
+      "by": "routine",
+      "date": "2026-12-05",
+      "note": "Activity flag: 7303 stars on 12 commits is a typical pattern for a Google Research code release with a single initial dump. No security concern from the flag alone.",
+      "reasons": [
+        "activity: 7303 stars on only 12 commit(s)"
+      ]
+    }
+  },
+  "Tencent/LoopForge": {
+    "repo": "Tencent/LoopForge",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/Tencent/LoopForge/security/advisories",
+        "count": 0,
+        "latestRelease": "0.4.3",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "Tencent/LoopForge CVE",
+          "Tencent/LoopForge vulnerability",
+          "Tencent/LoopForge malware",
+          "Tencent/LoopForge scam"
+        ],
+        "results": 1,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "Tencent/LoopForge",
+        "stars": 6362,
+        "forks": 897,
+        "watchers": 47,
+        "openIssues": 639,
+        "hasIssues": true,
+        "contributors": 26,
+        "commits": 612,
+        "created": "2026-07-28",
+        "pushed": "2026-12-05",
+        "archived": false,
+        "ageDays": 131,
+        "flags": []
+      }
+    }
+  },
+  "nexu-io/openmotion": {
+    "repo": "nexu-io/openmotion",
+    "checked": "2026-12-05",
+    "verdict": "PASS",
+    "reasons": [],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/nexu-io/openmotion/security/advisories",
+        "count": 0,
+        "latestRelease": "0.2.1",
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "nexu-io/openmotion CVE",
+          "nexu-io/openmotion vulnerability",
+          "nexu-io/openmotion malware",
+          "nexu-io/openmotion scam"
+        ],
+        "results": 3,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "nexu-io/openmotion",
+        "stars": 18823,
+        "forks": 1872,
+        "watchers": 55,
+        "openIssues": 160,
+        "hasIssues": true,
+        "contributors": 54,
+        "commits": 945,
+        "created": "2026-05-11",
+        "pushed": "2026-12-04",
+        "archived": false,
+        "ageDays": 209,
         "flags": []
       }
     }

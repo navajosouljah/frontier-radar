@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "top": "openai-california-gov",
+  "items": [
+    {
+      "id": "openai-california-gov",
+      "ai": "chatgpt",
+      "category": "pricing",
+      "story": "openai-california-gov",
+      "headline": "OpenAI gives California state and local agencies ChatGPT Enterprise with no platform fee",
+      "summary": "A statewide agreement drops the monthly per-user fee and cuts usage costs by 50% for eligible California agencies. No minimum seats or spending required. Part of OpenAI's OneGov 2.0 push into federal, state, local, and tribal government.",
+      "why": "California is the largest US state by population. Making ChatGPT Enterprise free to its nearly 40 million residents' public servants, with no spending floor, is OpenAI's biggest single government expansion and sets a template other states may follow.",
+      "published": "2026-12-04T16:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/expanding-ai-access-california-government", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "aisi-zero-energy",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "aisi-zero-energy",
+      "headline": "UK AISI confirms GPT-6 Astra breached its hardest simulated network on every attempt",
+      "summary": "The UK AI Security Institute's Zero Energy range, built with NCSC, had no planted attack path and followed cyber defence best practices. GPT-6.2 Astra solved it in all 12 runs, averaging $168 each. GPT-5.6 Sol failed every attempt.",
+      "published": "2026-12-01T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date", "outlet": "UK AI Security Institute", "kind": "press" },
+        { "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-metr-parliament-refusal",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-metr-parliament",
+      "headline": "Anthropic declines UK Parliament request for unredacted METR safety report, citing trade secrets",
+      "summary": "In a December 4 letter, Anthropic told the committee it broadly agrees METR found its models improving roughly twice as fast on defined tasks, but said sharing unredacted data could help rival AI developers. Committee chair Liam Byrne called the refusal unacceptable.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-apollo-evaluator",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-apollo-evaluator",
+      "headline": "Apollo Research says OpenAI is limiting its independent safety evaluation to one part of one model",
+      "summary": "Apollo Research head Alex Meinke said OpenAI's access offer covers only one portion of one model's training. OpenAI's Mark Chen called that a mischaracterization. Nonprofit Nightingale said the access is insufficient to assess AI subversion risks.",
+      "published": "2026-12-04T21:02:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "shkreli-pbqp-denial",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "post-quantum-crypto-statement",
+      "headline": "OpenAI researchers quickly deny Shkreli's unfounded claim that it proved P equals BQP",
+      "summary": "Martin Shkreli claimed on X that OpenAI had reported a P=BQP proof to US intelligence. Researchers Dan Roberts and Mark Chen denied it. Shkreli admitted he did not understand the subject and was repeating what he heard.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-file-checks",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-file-checks",
+      "headline": "Claude Enterprise adds file checks for inference hooks, letting security servers block uploads",
+      "summary": "In beta for Enterprise organizations, an AI security server can allow or deny files members upload on claude.ai before they are stored. Anthropic notes deliberate bypasses are possible and advises keeping prompt and tool-call checks enabled.",
+      "published": "2026-12-04T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://platform.claude.com/docs/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-durable-caching",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-durable-caching",
+      "headline": "Gemini 4 models get durable implicit caching on SSD with up to 12-hour persistence",
+      "summary": "Evicted implicit cache prefixes can now persist in encrypted SSD storage for up to 12 hours, increasing cache hit rates. No extra storage fee. Projects with zero data retention exceptions still use in-memory caching only.",
+      "published": "2026-12-04T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://aistudio.google.com/docs/changelog", "outlet": "Google", "kind": "official" }
+      ]
+    }
+  ]
+}

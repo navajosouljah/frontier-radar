@@ -28,5 +28,11 @@
     "date": "2026-12-04",
     "kind": "open-advisories",
     "reason": "1 open CVE(s) found by search: CVE-2026-142227 low (unpatched)"
+  },
+  {
+    "repo": "BaaRai/ARTEX",
+    "date": "2026-12-05",
+    "kind": "open-advisories",
+    "reason": "3 open advisory(ies): GHSA-wmcc-wqq5-h7m8 high (unpatched), GHSA-m4h4-qcv8-x4c8 high (unpatched), GHSA-7w8h-wjpx-rxc7 high (unpatched)"
   }
 ]

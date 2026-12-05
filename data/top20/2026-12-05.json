@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-05",
+  "projects": [
+    {
+      "rank": 1,
+      "kind": "repo",
+      "name": "ECC",
+      "ai": "claude",
+      "url": "https://github.com/affaan-m/ECC",
+      "oneliner": "Agent harness providing skills, memory, and security for Claude Code, Codex, and Cursor agents.",
+      "why": "316K stars and the leading multi-agent harness. Bridges the Claude, OpenAI, and Grok Build ecosystems.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 2,
+      "kind": "repo",
+      "name": "Orca",
+      "ai": "claude",
+      "url": "https://github.com/stablyai/orca",
+      "oneliner": "Runs a fleet of bots on your own subscriptions across Claude Code, Codex, and other coding agents.",
+      "why": "156K stars, up 14K this week. Manages multiple AI coding subscriptions from one dashboard.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 3,
+      "kind": "repo",
+      "name": "awesome-design-md",
+      "ai": "claude",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "oneliner": "Collection of DESIGN.md files from brand design systems so coding agents can generate matching UIs.",
+      "why": "134K stars. The reference design vocabulary for AI-generated UIs.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 4,
+      "kind": "repo",
+      "name": "archify",
+      "ai": "claude",
+      "url": "https://github.com/tt-a1i/archify",
+      "oneliner": "Claude Code skill that turns ideas into interactive diagrams and architecture analyses.",
+      "why": "New to the list with 103K stars. The fastest-growing architecture visualization skill this week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 5,
+      "kind": "repo",
+      "name": "free-claude-code",
+      "ai": "claude",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "oneliner": "Uses Claude Code and other harnesses for free from terminal, IDE, app, or browser.",
+      "why": "76K stars. The leading free-tier Claude Code wrapper, up 388 stars today alone.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 6,
+      "kind": "repo",
+      "name": "chrome-devtools-mcp",
+      "ai": "claude",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "oneliner": "Chrome DevTools MCP server for coding agents.",
+      "why": "60K stars, up 346 today. Bridges browser debugging and AI coding agents via MCP.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 7,
+      "kind": "repo",
+      "name": "REA",
+      "ai": "claude",
+      "url": "https://github.com/morluto/rea",
+      "oneliner": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "why": "Still the most-starred AI reverse engineering tool on GitHub, holding its top spot from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 8,
+      "kind": "repo",
+      "name": "Superpowers",
+      "ai": "claude",
+      "url": "https://github.com/obra/superpowers",
+      "oneliner": "An agentic skills framework and software development methodology that works.",
+      "why": "333K stars with steady weekly growth. The largest skills framework in the Claude ecosystem.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 9,
+      "kind": "repo",
+      "name": "Strata",
+      "ai": "chatgpt",
+      "url": "https://github.com/Niko1221/Strata",
+      "oneliner": "Runs large AI models on consumer hardware with one-click installer for Windows, Linux, and macOS.",
+      "why": "New to the list with 51K stars, up 787 today. Lowers the bar for running frontier models locally.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 10,
+      "kind": "repo",
+      "name": "OpenCode",
+      "ai": "claude",
+      "url": "https://github.com/anomalyco/opencode",
+      "oneliner": "The open-source coding agent with terminal TUI, desktop app, and IDE extension.",
+      "why": "The leading open-source alternative to proprietary coding agents. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 11,
+      "kind": "repo",
+      "name": "TradingAgents",
+      "ai": "chatgpt",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "oneliner": "Multi-agent LLM trading framework that simulates a trading firm with analyst, researcher, and risk manager agents.",
+      "why": "The largest open-source AI trading framework. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 12,
+      "kind": "repo",
+      "name": "Gemini CLI",
+      "ai": "gemini",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "oneliner": "Google's official terminal AI agent powered by the Gemini API.",
+      "why": "Google's answer to Claude Code. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 13,
+      "kind": "repo",
+      "name": "last30days-skill",
+      "ai": "claude",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "oneliner": "AI agent skill that researches a topic across Reddit, X, YouTube, HN, and 15+ other sources.",
+      "why": "81K stars, up 5K this week. The leading multi-source research skill for coding agents.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 14,
+      "kind": "repo",
+      "name": "openui",
+      "ai": "chatgpt",
+      "url": "https://github.com/thesysdev/openui",
+      "oneliner": "Open standard for generative UI.",
+      "why": "New to the list with 17K stars, up 969 today. Defines how AI models describe interactive UI components.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 15,
+      "kind": "repo",
+      "name": "diagram-design",
+      "ai": "claude",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "oneliner": "Editorial diagram design for AI coding tools, with 54 diagram types as self-contained HTML and SVG.",
+      "why": "79K stars, up 5K this week. The leading diagram generation skill.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 16,
+      "kind": "repo",
+      "name": "claude-mem",
+      "ai": "claude",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "oneliner": "Persistent context across sessions for every AI coding agent.",
+      "why": "The leading agent memory tool as cross-session context becomes standard. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 17,
+      "kind": "repo",
+      "name": "stitch-skills",
+      "ai": "gemini",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "oneliner": "Agent Skills library for the Stitch MCP server, compatible with Claude Code, Gemini CLI, and others.",
+      "why": "Google Labs bridging the Gemini and Claude agent ecosystems. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 18,
+      "kind": "repo",
+      "name": "OpenMausBot",
+      "ai": "grok",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "oneliner": "Open-source Grok Bot alternative with a virtual machine that bots can use.",
+      "why": "The leading self-hosted Grok Bot alternative. Returning from last week.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 19,
+      "kind": "repo",
+      "name": "paper-orchestra",
+      "ai": "gemini",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "oneliner": "Multi-agent framework for automated AI research paper writing.",
+      "why": "New to the list with 7.3K stars. From Google Research, automates the full research paper pipeline.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    },
+    {
+      "rank": 20,
+      "kind": "repo",
+      "name": "LoopForge",
+      "ai": "claude",
+      "url": "https://github.com/Tencent/LoopForge",
+      "oneliner": "Self-hosted workflows that orchestrate coding agents with human approval gates.",
+      "why": "New to the list from Tencent. Adds enterprise-grade human-in-the-loop controls to AI agent workflows.",
+      "sources": [{ "url": "https://github.com/trending?since=weekly", "outlet": "GitHub trending", "kind": "community" }]
+    }
+  ]
+}

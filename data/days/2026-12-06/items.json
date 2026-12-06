@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-06",
+  "top": "crypto-joint-statement",
+  "items": [
+    {
+      "id": "crypto-joint-statement",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "crypto-joint-statement",
+      "headline": "OpenAI and Anthropic say their AI models found weaknesses in internet cryptography",
+      "summary": "In a joint statement, both companies say researchers testing unreleased models separately found mathematical weaknesses in some cryptography protecting the internet. They say the flaws have always existed, are not an immediate threat, and do not affect NIST post-quantum standards.",
+      "why": "This is the first time two leading AI labs have jointly confirmed their models can find real mathematical weaknesses in internet cryptography. It adds hard evidence to the post-quantum urgency that earlier this week triggered a crypto selloff and an industry-wide push to migrate.",
+      "published": "2026-12-05T09:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/joint-statement-recent-advances-cryptography", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://www.anthropic.com/news/joint-statement-cryptography", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "crypto-joint-statement-claude",
+      "ai": "claude",
+      "category": "policy",
+      "story": "crypto-joint-statement",
+      "headline": "Claude's unreleased models independently found the same cryptographic weaknesses OpenAI reported",
+      "summary": "Anthropic says its researchers discovered the flaws separately from OpenAI. Both companies have restricted access to findings, tightened model security, and plan to move their own systems to post-quantum cryptography by the first half of 2027.",
+      "published": "2026-12-05T09:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/joint-statement-cryptography", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://openai.com/index/joint-statement-recent-advances-cryptography", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-distillation-china",
+      "ai": "gemini",
+      "category": "policy",
+      "story": "gemini-distillation-china",
+      "headline": "Chinese AI developers target Gemini 4 for distillation after Anthropic and OpenAI lock down",
+      "summary": "The Information reports Chinese labs are turning to Google's Gemini 4 Carbon and Neon after Anthropic cut reasoning extraction by up to 99% and OpenAI dropped prompt success rates to 0.2%. Google says it is blocking suspicious accounts.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "grok-48-teaser",
+      "ai": "grok",
+      "category": "model",
+      "story": "grok-48-teaser",
+      "headline": "Grok 4.8 teaser image hints at December 9 release date",
+      "summary": "A teaser image showing the Grok 4.8 name and a faint number 9 circulated on X. Musk said in September the model is 2.5 trillion parameters on a new C++ stack. SpaceXAI has not confirmed a release date.",
+      "published": "2026-12-06T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "claude-opus-sonnet-next",
+      "ai": "claude",
+      "category": "model",
+      "story": "claude-opus-sonnet-next",
+      "headline": "Anthropic tests newer Opus Next and Sonnet Next checkpoints in stealth routing",
+      "summary": "TestingCatalog reports Anthropic rotated in updated checkpoints of unreleased models testers call Opus Next and Sonnet Next on December 2. Testers say the latest Opus Next is the most token-efficient yet, and Sonnet Next shows large gains on 3D and vision tasks.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "gemini-flow-agent",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-flow-agent",
+      "headline": "Google tests upgraded Flow agent with long video creation and full-screen interface",
+      "summary": "An interface hint in Google's Flow video tool reads 'A more powerful Flow agent, full-screen chat, and long video creation.' The agent's prompt bar moves to center screen, suggesting a major upgrade to Google's AI video capabilities.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-tests-new-flow-agent-with-long-video-creation-support/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "top": "claude-outage-dec-7",
+  "items": [
+    {
+      "id": "claude-outage-dec-7",
+      "ai": "claude",
+      "category": "policy",
+      "story": "claude-outage-dec-7",
+      "headline": "Claude services hit elevated errors across all products for nearly an hour",
+      "summary": "Anthropic's claude.ai, the Claude API, Claude Code, and Claude Cowork experienced elevated errors from 07:16 to 08:09 UTC on December 7. The cause was identified by 08:03 and all services were resolved by 08:21 UTC.",
+      "why": "The outage hit every Claude product at once, including the API and coding tools, during working hours in Asia and Europe. While brief, it shows how much of the developer ecosystem now depends on Claude's uptime.",
+      "published": "2026-12-07T07:30:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://status.claude.com", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-tumbler-ridge-unsealed",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "chatgpt-tumbler-ridge-unsealed",
+      "headline": "Judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+      "summary": "U.S. District Judge Jacqueline Corley ruled Dec 3 that OpenAI cannot keep the shooter's ChatGPT logs sealed. The documents, with narrowly tailored redactions for weapons details, are scheduled for public release on Dec 8.",
+      "published": "2026-12-05T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.ctvnews.ca/vancouver/article/us-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations/", "outlet": "CTV News", "kind": "press" },
+        { "url": "https://globalnews.ca/news/12179914/openai-tumbler-ridge-shooter-chatgpt-logs-court/", "outlet": "Global News", "kind": "press" },
+        { "url": "https://www.motherjones.com/media/2026/12/openai-chatgpt-tumbler-ridge-shooting-chat-logs-unsealed/", "outlet": "Mother Jones", "kind": "press" }
+      ]
+    },
+    {
+      "id": "codex-astra-next-routing",
+      "ai": "chatgpt",
+      "category": "model",
+      "story": "codex-astra-next-routing",
+      "headline": "Testers report OpenAI routing some Codex users to an unreleased model beyond GPT-6.2 Astra",
+      "summary": "Several Codex testers say selecting GPT-6.2 Astra sometimes produces output from a faster, more token-efficient model. Community testers call it 'Astra Next.' OpenAI has not confirmed a new model or release date.",
+      "published": "2026-12-07T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "claude-enterprise-auto-router",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-enterprise-auto-router",
+      "headline": "Anthropic tests Auto router for Claude Enterprise that picks the right model per chat",
+      "summary": "In a private Enterprise beta, a new Auto option reads the first message of a chat and selects Opus 5.5, Sonnet 5.5, or Haiku 5.5 with no extra router charge. Anthropic has not announced the feature publicly.",
+      "published": "2026-12-07T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "antigravity-deepagent-review-agent",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "antigravity-deepagent-review-agent",
+      "headline": "Google develops deepagent and review-agent coding features for Antigravity",
+      "summary": "App strings in Antigravity show two experimental agents: deepagent for planning, building, and verifying complex coding tasks, and review-agent for auditing code changes and surfacing bugs. Google has not announced either.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-develops-deepagent-and-review-agent-for-antigravity/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

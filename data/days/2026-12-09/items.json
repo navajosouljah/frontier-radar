@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-09",
+  "top": "google-nano-banana-3",
+  "items": [
+    {
+      "id": "google-nano-banana-3",
+      "ai": "gemini",
+      "category": "model",
+      "story": "google-nano-banana-3",
+      "headline": "Google launches Nano Banana 3 with layered editing, object isolation and SVG output",
+      "summary": "Google's latest image model lets users select and edit individual objects, split images into layers, produce editable SVGs and render transparent backgrounds. It is rolling out to Gemini, Search, Flow and the Gemini API.",
+      "why": "Nano Banana 3 turns AI image generation into a true editing workflow where designers can fix a headline or recolor one object without regenerating the whole image. It is the first major AI image model to ship native editable SVG output at scale.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "outlet": "Google", "kind": "official" },
+        { "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/", "outlet": "Google", "kind": "official" },
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "nyt-sues-spacexai-grok",
+      "ai": "grok",
+      "category": "policy",
+      "story": "nyt-sues-spacexai-grok",
+      "headline": "New York Times sues SpaceXAI, alleging Grok was trained on millions of its articles",
+      "summary": "The Times filed a copyright complaint Dec 7 in San Francisco federal court. It claims Grok recites Times content verbatim, circumvents its paywall and diverts web traffic. The Times seeks billions in damages and destruction of infringing models.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit", "outlet": "Axios", "kind": "press" },
+        { "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/", "outlet": "TechCrunch", "kind": "press" },
+        { "url": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html", "outlet": "CNBC", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-dwarf-planet",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-dwarf-planet",
+      "headline": "Claude Fable 5.2 helped a PhD student discover a dwarf planet candidate beyond Neptune",
+      "summary": "University of Toronto student Nolan Koblischke asked Claude to search public telescope data. Claude wrote shift-and-stack software and found a 700-900 km object in TESS images in under five hours. An MIT team independently confirmed the same object, TESS TNO-2.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-coding-agents-rct",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-coding-agents-rct",
+      "headline": "Anthropic study finds researchers given Claude Code started 14% more empirical projects",
+      "summary": "A randomized trial of about 400 social scientists showed those with two months of Claude Code access initiated more research projects over six months. Paper submissions did not rise significantly. Participants said data access and writing were bigger obstacles than coding.",
+      "published": "2026-12-07T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/research/social-science-rct", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "quickbooks-in-claude",
+      "ai": "claude",
+      "category": "apps",
+      "story": "quickbooks-in-claude",
+      "headline": "Intuit launches QuickBooks and Accountant Suite plugins for Claude",
+      "summary": "US business owners can now use Claude to categorize transactions, reconcile accounts, manage bills and draft overdue invoice reminders through QuickBooks. An accountant plugin is in beta. All changes require user approval by default.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/", "outlet": "Intuit", "kind": "press" },
+        { "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/", "outlet": "PYMNTS", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-vulnerability-response",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-vulnerability-response",
+      "headline": "OpenAI details how Codex and Daybreak helped find a critical .NET vulnerability",
+      "summary": "Searchlight Cyber researchers used Codex and Daybreak to discover a chain of logic flaws in .NET that allowed unauthenticated code execution on Exchange Server. Microsoft patched it as CVE-2026-142748. OpenAI expanded Daybreak access to trusted security researchers.",
+      "published": "2026-12-08T18:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/vulnerability-response-with-ai", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-platform-dec-8",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-platform-dec-8",
+      "headline": "Anthropic ships Centralized Management, expanded Compliance API and Workload auth grants",
+      "summary": "Claude Enterprise organizations can now manage all child organizations from admin.claude.com with one API key. The Compliance API reads cross-organization security events. A new beta lets Managed Agents call OAuth-protected MCP servers without storing secrets.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://platform.claude.com/docs/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-notebook-comics",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-notebook-comics",
+      "headline": "Google tests Comics feature in Gemini Notebook powered by Nano Banana 3",
+      "summary": "Gemini Notebook can turn notes into illustrated multi-panel stories with options for style, language, format and length. The feature appears in the Studio panel on web, Android and iOS. Google has not announced it officially.",
+      "published": "2026-12-08T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/", "outlet": "9to5Google", "kind": "community" }
+      ]
+    },
+    {
+      "id": "chatgpt-dots-email",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-dots-email",
+      "headline": "OpenAI prepares dedicated email inboxes for ChatGPT Dots agents",
+      "summary": "Code and interface strings suggest Dots will get permanent email addresses for handling tasks, forwarding messages and joining CC threads. An OpenAI staffer confirmed the feature is coming soon. It has not been officially launched.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-prepares-dedicated-email-inboxes-for-chatgpt-dots/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

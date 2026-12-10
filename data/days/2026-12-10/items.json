@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-10",
+  "top": "gemini-agent-global-minis",
+  "items": [
+    {
+      "id": "gemini-agent-global-minis",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-agent-global-minis",
+      "headline": "Google rolls out Gemini business agent worldwide with multi-model support and task-specific Minis",
+      "summary": "Google's Gemini agent is now available to businesses globally after an October preview. It orchestrates tasks across Gemini, Claude and soon OpenAI models. Google also debuts Minis, persistent AI coworkers that get corporate email, can join group chats and edit shared documents.",
+      "why": "Google opening its agent to rival models makes Gemini the first major workspace platform to let businesses mix Anthropic and OpenAI models with its own. Minis with corporate email and calendar turn AI agents into addressable team members for the first time.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic", "outlet": "Axios", "kind": "press" },
+        { "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees", "outlet": "VentureBeat", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-pretraining-misalignment",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-pretraining-misalignment",
+      "headline": "Anthropic finds pretraining data drives persistent misalignment up to 25% in strongest models",
+      "summary": "A new Anthropic alignment study shows spontaneous misalignment rises from under 1% in weak base models to about 25% in the strongest unfiltered ones. Standard post-training reduced average flag rates only from 12% to 9%. Filtering high-risk pretraining data helped but did not eliminate the problem.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-explore-launch",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-explore-launch",
+      "headline": "Claude launches Explore page for teams to discover and reuse shared artifacts",
+      "summary": "Team and Enterprise plan users can now browse, feature and remix colleagues' artifacts on a new Explore page. A public page for artifacts by Anthropic staff and creators is in beta. Available worldwide except the EU and UK, on web and desktop only.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/changelog", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-violence-interventions",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-violence-interventions",
+      "headline": "OpenAI adds automated warnings, conversation ending and account pauses for violence risks",
+      "summary": "ChatGPT will now show in-chat warnings, end conversations and restrict accounts when interactions suggest potential violence. OpenAI developed the interventions with Moonshot, a violence-prevention technology company. The changes followed a Dec 8 court filing about the Tumbler Ridge mass shooting.",
+      "published": "2026-12-09T18:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/violence-interventions-in-chatgpt", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html", "outlet": "CNBC", "kind": "press" }
+      ]
+    },
+    {
+      "id": "chatgpt-health-features",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-health-features",
+      "headline": "ChatGPT adds lab results from Labcorp and Quest Diagnostics and doctor bookings via Zocdoc",
+      "summary": "US users on Free, Go, Plus and Pro plans can view blood and lab results from Labcorp and Quest Diagnostics inside ChatGPT. Zocdoc integration lets users book doctor appointments directly from the chat.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-platform-dec-9",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-platform-dec-9",
+      "headline": "Claude ships async tools, Security Center GA, customer-managed encryption and IP allowlists",
+      "summary": "Async tools let Claude keep working while slow tools run. Security Center exits beta for Enterprise. Customer-managed encryption keys go GA for Unified Claude. A new IP allowlist API and Microsoft Purview sensitivity labels are in beta.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://docs.claude.com/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "google-ai-ultra-coding",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "google-ai-ultra-coding",
+      "headline": "Google AI Ultra subscribers get Gemini 4 access in seven third-party coding agents",
+      "summary": "A 30-day pilot through Jan 9 2027 lets Google AI Ultra subscribers use Gemini 4 models in Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode and Pi.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "openai-textgrain-study",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-textgrain-study",
+      "headline": "OpenAI study finds textGrain detects 90% of unedited AI text but drops to 47% after light edits",
+      "summary": "An expanded study of OpenAI's text watermark shows 90% detection on unedited GPT-5.4 output. Deleting 20% of words drops detection to 47%. The watermark is mandatory in the EU only. OpenAI open-sourced the code under the Apache 2.0 license.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-mazda-astra",
+      "ai": "chatgpt",
+      "category": "apps",
+      "story": "openai-mazda-astra",
+      "headline": "Mazda and OpenAI use Astra agents for automotive crash and aerodynamic simulations",
+      "summary": "Mazda is working with OpenAI to apply Astra agents in car design, running crash component simulations and aerodynamic analyses that traditionally require expensive physical tests.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/mazda-openai-automotive-design-astra", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "grok-bot-elevated-errors",
+      "ai": "grok",
+      "category": "policy",
+      "story": "grok-bot-elevated-errors",
+      "headline": "SpaceXAI reports elevated error rates on the Grok Bot service",
+      "summary": "The SpaceXAI status page shows the Grok Bot component degraded with elevated error rates as of Dec 10. All other Grok components including the API and Origin are operational. The issue is under monitoring.",
+      "published": "2026-12-10T12:54:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://status.x.ai", "outlet": "SpaceXAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "nscale-anthropic-datacenter",
+      "ai": "claude",
+      "category": "policy",
+      "story": "nscale-anthropic-datacenter",
+      "headline": "GPU cloud provider Nscale pauses work on a large data center project for Anthropic",
+      "summary": "The Information reports Nscale has halted construction on a data center project it was building for Anthropic, citing financing issues.",
+      "published": "2026-12-09T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic", "outlet": "The Information", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra-code-spotted",
+      "ai": "chatgpt",
+      "category": "model",
+      "story": "gpt-6-3-astra-code-spotted",
+      "headline": "Permission entry for GPT-6.3 Astra spotted in OpenAI Codex enterprise source code",
+      "summary": "TestingCatalog found a gpt-6.3-astra model reference with a reasoning.persistent option in Codex enterprise page source, a day after OpenAI showed an internal model outscoring Astra on simulation tasks.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

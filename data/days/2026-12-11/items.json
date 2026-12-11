@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-11",
+  "top": "anthropic-risk-report-dec",
+  "items": [
+    {
+      "id": "anthropic-risk-report-dec",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-risk-report-dec",
+      "headline": "Anthropic raises AI R&D automation risk to 'uncertain' and delays next frontier model pretraining",
+      "summary": "Anthropic raised catastrophic misalignment risk from 'very low' to 'low' and AI R&D automation risk from 'low' to 'uncertain' after an internal model crossed a warning threshold. It delayed pretraining for the next frontier model until January.",
+      "why": "This is the first time a major AI lab has raised a risk level and delayed a frontier model in the same update. It signals that leading labs are finding concrete reasons to slow down, not just talking about it.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/risk-report-updates", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-duet-launch",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-duet-launch",
+      "headline": "Claude Duet exits research preview, now available on Pro, Max, Ultra and Team plans in 150+ countries",
+      "summary": "Anthropic's proactive work agent leaves its US-only research preview and drops the waitlist. Duet runs on Opus 5.5, monitors email, calendar and connected tools, starts tasks unprompted and sends morning briefings. Available on iOS, Android, Mac and web but not yet in the EEA, UK or Switzerland.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/changelog", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-transcribe-1",
+      "headline": "Google launches Gemini Transcribe 1 with 2.2% word error rate across 93 languages",
+      "summary": "A new batch speech-to-text model handles recordings up to 8 hours, provides word-level timestamps, separates up to 8 speakers in recordings under 15 minutes and accepts 1,000 custom vocabulary terms. Available through the Gemini API.",
+      "published": "2026-12-10T17:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "outlet": "Google", "kind": "official" },
+        { "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-chrome-skills",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-chrome-skills",
+      "headline": "Gemini skills in Chrome get reference files, chat creation and automatic application",
+      "summary": "Three updates to Chrome skills: users can attach reference files like style guides, build skills through a conversation with Gemini and have relevant saved skills apply automatically while browsing. Google says millions of skills have been created since launch.",
+      "published": "2026-12-10T18:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/", "outlet": "Google", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-connected-apps-70",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-connected-apps-70",
+      "headline": "Gemini app passes 70 connected apps with any.do, ReadAI, GoDaddy, Calm and more",
+      "summary": "New integrations span productivity, business, home and health. Additions include any.do for calendars, ReadAI for meeting recaps, GoDaddy and Hublocal for business, Realtor.com for home searches, and Calm and Cost Plus Drugs for wellness.",
+      "published": "2026-12-10T17:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-image-shopping",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-image-shopping",
+      "headline": "ChatGPT lets US users order merchandise from their AI-generated images through Fourthwall",
+      "summary": "Users can now shop physical products from images they create in ChatGPT. Tap the shopping bag on mobile or hover on web to pick a product and check out. Partner Fourthwall handles printing and shipping. Rolling out in the US only.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "nscale-datacenter-confirmed",
+      "ai": "claude",
+      "category": "policy",
+      "story": "nscale-anthropic-datacenter",
+      "headline": "Nscale pauses 8 GW data center project for Anthropic as financing issues and Nvidia austerity bite",
+      "summary": "Nscale halted construction at its Monarch Compute Campus in West Virginia where about a third of the initial 1.38 GW capacity was earmarked for Anthropic, which had planned to spend up to $45B on Nvidia chips there. The pause follows difficulty securing project financing and may last into 2027.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic", "outlet": "The Information", "kind": "press" },
+        { "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "chatgpt-elevated-errors-dec",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "chatgpt-elevated-errors-dec",
+      "headline": "ChatGPT and Codex hit by three separate outages across Dec 10-11",
+      "summary": "OpenAI's status page reports three resolved incidents in two days. Dec 10 brought elevated errors on ChatGPT web and Codex. Two more incidents on Dec 11 affected conversations on Business, Education, Team and Work plans as well as Codex.",
+      "published": "2026-12-11T13:01:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://status.openai.com", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-persistent-reasoning",
+      "ai": "chatgpt",
+      "category": "model",
+      "story": "gpt-6-3-astra-code-spotted",
+      "headline": "ChatGPT code reveals hidden Persistent reasoning mode linked to unreleased GPT-6.3 Astra",
+      "summary": "TestingCatalog found a hidden Persistent reasoning level in ChatGPT's web code, accessible past the power slider's last stop. The mode keeps the model working until a result is ready, then continues monitoring. It is linked to a leaked GPT-6.3 Astra permission entry from a previous code find.",
+      "published": "2026-12-11T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "openai-sf-housing",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-sf-housing",
+      "headline": "OpenAI commits up to $100M in loans for San Francisco housing, starting with affordable senior homes",
+      "summary": "OpenAI is backing the SF Housing Catalyst Fund with up to $100M in lower-cost loans for projects stalled by high construction and financing costs. The first $30M goes to affordable senior housing on Treasure Island.",
+      "published": "2026-12-10T15:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/investing-in-san-francisco-housing", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-api-dec-10",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-api-dec-10",
+      "headline": "Claude ships Admin API for project tags and OpenTelemetry spans for Message Batches",
+      "summary": "Enterprise organizations can now manage project tags through the Admin API to classify usage and cost. The API also emits OpenTelemetry spans for individual requests within a Message Batch, with the option to turn them off per batch.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://platform.claude.com/docs/en/release-notes/overview", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-antigravity-reset",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-antigravity-reset",
+      "headline": "TestingCatalog spots a Reset button for Antigravity banked resets in Google code",
+      "summary": "A TestingCatalog teardown found code for a Reset button tied to banked compute resets in Google's Antigravity coding agent. The feature is not yet live.",
+      "published": "2026-12-11T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-prepares-reset-button-for-antigravity-banked-resets/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

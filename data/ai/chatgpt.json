@@ -1,6 +1,6 @@
 {
-  "flagship": "GPT-6.2 Astra",
-  "newest": "2026-11-17",
+  "flagship": "GPT-6.3 Astra",
+  "newest": "2026-12-11",
   "plans_from": "$8 / month (Go); Plus $20",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "kind": "official"
     },
     {
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "outlet": "OpenAI",
       "kind": "official"
     },

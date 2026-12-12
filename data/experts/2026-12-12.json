@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-12",
+  "debate": {
+    "title": "Is GPT-6.3 Astra a real upgrade or incremental?",
+    "consensus": "Most early reactions focus on the generous 3x usage boost and new audio-video capabilities. Skeptics note the hallucination rate climbed five points and the model still trails Claude Fable 5.2 on the Intelligence Index.",
+    "story": "gpt-6-3-astra-code-spotted"
+  },
+  "quotes": [
+    {
+      "person": "Simon Willison",
+      "role": "AI tools developer",
+      "outlet": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "quote": "A 3x usage boost is a really big deal.",
+      "stance": "impressed",
+      "ai": "chatgpt",
+      "story": "gpt-6-3-astra-code-spotted",
+      "said": "2026-12-11"
+    }
+  ]
+}

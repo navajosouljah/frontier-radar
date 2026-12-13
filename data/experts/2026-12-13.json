@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "debate": {
+    "title": "Can GPT-6.3 Astra close the gap with Claude Fable?",
+    "consensus": "Early testers call Astra a big coding and writing upgrade over GPT-6.2 but say Fable still leads on the hardest tasks.",
+    "story": "gpt-6-3-astra-code-spotted"
+  },
+  "quotes": [
+    {
+      "person": "Katie Parrott",
+      "role": "Staff writer",
+      "outlet": "Every",
+      "url": "https://every.to/vibe-check/gpt-6-3",
+      "quote": "I haven't been this tempted to make an OpenAI model my daily driver since GPT-5.6 Sol.",
+      "stance": "impressed",
+      "ai": "chatgpt",
+      "story": "gpt-6-3-astra-code-spotted",
+      "said": "2026-12-11"
+    }
+  ]
+}

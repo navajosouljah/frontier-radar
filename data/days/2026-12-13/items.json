@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "top": "gemini-notebook-gemini4",
+  "items": [
+    {
+      "id": "gemini-notebook-gemini4",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-notebook-gemini4",
+      "headline": "Gemini Notebook upgrades to Gemini 4 with 93% fewer hallucinations in Google's own tests",
+      "summary": "Gemini Notebook chat now runs on Gemini 4 for Google AI subscribers. Google's NotebookBench shows 93% fewer hallucinations, 21% more citations and 13% faster answers. Web search is now toggleable.",
+      "why": "Putting Gemini 4 behind Notebook's grounded answers fixes the product's biggest complaint. The 93% hallucination reduction is self-reported by Google, but if it holds, Notebook jumps ahead of competitors in source-faithful Q&A.",
+      "published": "2026-12-12T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/", "outlet": "Google", "kind": "official" },
+        { "url": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "amodei-time-poty",
+      "ai": "claude",
+      "category": "policy",
+      "story": "amodei-time-poty",
+      "headline": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+      "summary": "Amodei becomes the eighth solo business leader to receive the title. TIME cited his work pioneering frontier AI while publicly warning about its risks. The pick comes three weeks after Anthropic's Nasdaq debut.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://time.com/7012795/dario-amodei/", "outlet": "TIME", "kind": "press" },
+        { "url": "https://www.devdiscourse.com/article/international/4020163-anthropic-ceo-dario-amodei-named-times-person-of-the-year", "outlet": "Reuters", "kind": "press", "repeats": "https://time.com/7012795/dario-amodei/" }
+      ]
+    },
+    {
+      "id": "claude-duet-global",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-duet-global",
+      "headline": "Anthropic drops Claude Duet waitlist and exits research preview in over 150 countries",
+      "summary": "Claude Duet is now available without a waitlist to Pro, Max, Ultra and Team subscribers in 150+ countries. Not yet in the EEA, UK or Switzerland. Duet completes more steps on its own and asks for approval a third less often.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://support.claude.com/en/articles/12138966", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries", "outlet": "9to5Mac", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-launch",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-transcribe-launch",
+      "headline": "Google releases Gemini Transcribe 1 for batch audio and Transcribe Live 1 for streaming",
+      "summary": "Transcribe 1 handles recordings up to 8 hours with word-level timestamps across 93 languages. Transcribe Live 1 targets real-time voice agents. Google reports 2.2% and 2.6% word error rates respectively.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "outlet": "Google", "kind": "official" },
+        { "url": "https://www.eweek.com/news/google-gemini-transcribe-1-live-1/", "outlet": "eWeek", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-math-erh-dec",
+      "ai": "chatgpt",
+      "category": "model",
+      "story": "openai-math-erh-dec",
+      "headline": "OpenAI publishes 12 new math manuscripts including a 150-page extended Riemann hypothesis proof",
+      "summary": "OpenAI released 12 new manuscripts on Dec 12, building on its October batch of 722. The ERH proof passed independent Lean verification by MIT's Andrew Sutherland using Claude Code.",
+      "published": "2026-12-12T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "safety-insiders-lawmakers",
+      "ai": "claude",
+      "category": "policy",
+      "story": "safety-insiders-lawmakers",
+      "headline": "Former Anthropic and OpenAI safety staff join Encode to push frontier AI legislation",
+      "summary": "Gavin Weinberg (ex-Anthropic) and Jasmine Wang (ex-OpenAI) joined Encode to co-sponsor California SB 27, which would let the state limit frontier AI compute. Weinberg says Anthropic is racing toward recursive self-improvement.",
+      "published": "2026-12-12T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-chat-code-merge-leak",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-chat-code-merge-leak",
+      "headline": "TestingCatalog finds Merge Chat and Code option in Claude macOS beta",
+      "summary": "A teardown of the Claude desktop app found a Merge Chat and Code option in a New look beta section. The redesigned composer shows Chat, Local, Cloud and SSH modes in one dropdown. Anthropic has not announced it.",
+      "published": "2026-12-12T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "gemini-live-redesign",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-live-redesign",
+      "headline": "Gemini Live rolls out redesigned interface letting users type while voice stays active",
+      "summary": "Google is rolling out a new Gemini Live control bar on Android and iOS. Users can type prompts while voice mode stays active and interrupt spoken responses with a new voice question.",
+      "published": "2026-12-12T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/", "outlet": "9to5Google", "kind": "community" }
+      ]
+    }
+  ]
+}

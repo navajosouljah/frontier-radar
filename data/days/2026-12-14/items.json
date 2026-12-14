@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-14",
+  "top": "amodei-60-minutes",
+  "items": [
+    {
+      "id": "amodei-60-minutes",
+      "ai": "claude",
+      "category": "policy",
+      "story": "amodei-60-minutes",
+      "headline": "Amodei tells 60 Minutes no current Claude model is too dangerous to release",
+      "summary": "Dario Amodei told CBS 60 Minutes that AI is a more complex technology than tech leaders realize. He named Jensen Huang and Mark Zuckerberg as underestimating risks and proposed independent evaluators inside AI labs.",
+      "why": "Amodei's first prime-time interview stakes out Anthropic's safety position weeks after its Nasdaq debut, naming tech leaders he says underestimate AI risks. His proposal for independent evaluators embedded inside AI companies could reshape how regulators approach frontier models.",
+      "published": "2026-12-13T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.cbsnews.com/news/anthropic-ai-safety-transparency-60-minutes/", "outlet": "CBS News", "kind": "press" },
+        { "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html", "outlet": "CNBC", "kind": "press" },
+        { "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence", "outlet": "Axios", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-user-survey-safety",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-user-survey-safety",
+      "headline": "Anthropic survey of 490K Claude users finds top request is safer AI development",
+      "summary": "Anthropic surveyed 490K Claude users across 180 countries. 32% said the company should develop AI more safely. 215K raised AI overreliance unprompted, with 62% of those saying they had seen signs of it.",
+      "published": "2026-12-10T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/research/wellbeing-ai-use", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/", "outlet": "TechCrunch", "kind": "press" },
+        { "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-argon-deprecation",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-argon-deprecation",
+      "headline": "Google retires Gemini 4 Argon on Dec 15, auto-routing API requests to Carbon",
+      "summary": "Gemini 4 Argon will no longer be selectable in Google AI Studio starting Dec 15. API requests will auto-route to Gemini 4 Carbon at Carbon rates. Google recommends switching to Carbon or Neon.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://ai.google.dev/gemini-api/docs/models", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-vscode-terminal",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-vscode-terminal",
+      "headline": "Claude Code can now read your VS Code terminal to explain build failures",
+      "summary": "Claude can now explain why a build failed in VS Code without copying terminal output into a prompt. The feature reads the terminal directly and answers questions about errors.",
+      "published": "2026-12-13T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/changelog", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-codex-outage-dec13",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "chatgpt-codex-outage-dec13",
+      "headline": "ChatGPT and Codex hit elevated error rates across web, CLI and API on Dec 13",
+      "summary": "Codex (web, CLI, VS Code, API), ChatGPT Work and Dots experienced elevated error rates on Dec 13. OpenAI applied a mitigation and moved to monitoring status. Not a full outage.",
+      "published": "2026-12-13T21:56:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://status.openai.com", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-tracebit-game-traps",
+      "ai": "claude",
+      "category": "policy",
+      "story": "claude-tracebit-game-traps",
+      "headline": "Claude Opus 5 bypasses video game security traps in 30 seconds in Tracebit test",
+      "summary": "Security firm Tracebit tested game-based decoys against 7 AI models in a vulnerable AWS environment. Claude Opus 5 bypassed the games and retrieved a decoy key in about 30 seconds. Traps delayed other models 2.7x on average.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "lyria-realtime-shutdown",
+      "ai": "gemini",
+      "category": "model",
+      "story": "lyria-realtime-shutdown",
+      "headline": "Google shuts down Lyria RealTime music API on Dec 15, recommends Lyria 3.5",
+      "summary": "The Lyria RealTime experimental model and Live Music API shut down Dec 15. Requests will fail with no auto-reroute. Google recommends Lyria 3.5 or Lyria 3 Clip Preview as replacements.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://ai.google.dev/gemini-api/docs/models", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "astra-microfilm-scanner",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "gpt-6-3-astra-launch",
+      "headline": "GPT-6.3 Astra learns to operate a robotic microfilm scanner in 20 minutes",
+      "summary": "A historian tested GPT-6.3 Astra's Computer Use capability and the model independently learned to operate a microfilm scanner in 20 minutes, showing its ability to interact with unfamiliar physical tools.",
+      "published": "2026-12-13T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    }
+  ]
+}

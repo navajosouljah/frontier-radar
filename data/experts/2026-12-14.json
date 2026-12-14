@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "debate": {
+    "title": "GPT-6.3 Astra's creative and coding surprise",
+    "consensus": "Early testers praise Astra's creative output and note it unexpectedly gravitates toward C++, though head-to-head reasoning comparisons with Fable are still scarce.",
+    "story": "gpt-6-3-astra-launch"
+  },
+  "quotes": [
+    {
+      "person": "Simon Willison",
+      "role": "Django co-creator",
+      "outlet": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "quote": "Astra is the first model I've used which seems keen to use C++!",
+      "stance": "impressed",
+      "ai": "chatgpt",
+      "story": "gpt-6-3-astra-launch",
+      "said": "2026-12-13"
+    }
+  ]
+}

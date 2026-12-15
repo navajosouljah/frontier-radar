@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "top": "gemini-agent-consumer-launch",
+  "items": [
+    {
+      "id": "gemini-agent-consumer-launch",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-agent-consumer-launch",
+      "headline": "Google launches free Gemini agent with Agent tab in US, Canada, Australia and South Korea",
+      "summary": "A new Agent tab in the Gemini app handles tasks across Google apps, the web and phone calls in one conversation. It can sign in to sites via Password Manager, call businesses for quotes and check out with Google Pay. Background work runs in hardware-isolated VMs.",
+      "why": "Google is the first major AI lab to launch a full consumer agent at no cost, while Claude Duet and ChatGPT Work require paid plans. The Agent tab, business calling and Google Pay checkout move Gemini from a chatbot into a do-things-for-you assistant that touches daily spending.",
+      "published": "2026-12-14T17:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-skydive-merge",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-skydive-merge",
+      "headline": "ChatGPT merges Chat and Work into one tab and launches Skydive screen control for Mac",
+      "summary": "The separate Chat and Work tabs are gone. One conversation now handles quick questions and deep projects, with reasoning effort rising automatically. Skydive lets ChatGPT show or do tasks on a Mac screen. Rolling out to Plus, Pro and Business on all platforms.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-design-builtin",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-design-builtin",
+      "headline": "Claude Design moves into every conversation as the standalone site closes",
+      "summary": "Design, prototyping and slide creation are now built into Claude's main experience on all paid plans. The standalone claude.ai/design site closed Dec 14. Existing design systems carry over from the sidebar's Design tab.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/resources/product-updates", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-model-router",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-model-router",
+      "headline": "Anthropic launches Auto model router for Claude Enterprise in beta",
+      "summary": "Auto routes each new chat to Haiku 5.5, Sonnet 5.5 or Opus 5.5 based on the task. Enterprise admins opt in from Organization settings and track usage in Analytics. Members can still switch models. No extra charge.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/resources/product-updates", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-phone-widgets",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-phone-widgets",
+      "headline": "Claude lets Pro, Max and Ultra subscribers build custom phone widgets in beta",
+      "summary": "Users can ask Claude to build custom iPhone, iPad and Android Home Screen widgets. Widgets draw on one connected app or approved websites and refresh in the background. Requires iOS 26.4+ or Android 12+. Sharing is not yet supported.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/resources/product-updates", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "grok-bot-web-apps",
+      "ai": "grok",
+      "category": "feature",
+      "story": "grok-bot-web-apps",
+      "headline": "Grok Bot 1.11 lets bots build, publish and host web apps from a single conversation",
+      "summary": "Grok Bot 1.11.2 and 1.11.3 shipped Dec 14. Bots can now build and publish web apps from chat with hosting included. Other additions: Outlook mail triggers for routines, OneNote integration, and X Premium users get a bot computer with weekly allowance.",
+      "published": "2026-12-14T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://grok.com/product/bot/changelog", "outlet": "SpaceXAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "claude-vscode-terminal",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-vscode-terminal",
+      "headline": "Claude in VS Code can now read terminal output to help diagnose build failures",
+      "summary": "The Claude VS Code extension can use recent terminal commands, their output and open editor tabs to help debug problems like failed builds. Permission settings let users require approval for each lookup or turn it off entirely.",
+      "published": "2026-12-13T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://claude.com/resources/product-updates", "outlet": "Anthropic", "kind": "official" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "top": "gemini-decision-2",
+  "items": [
+    {
+      "id": "gemini-decision-2",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-decision-2",
+      "headline": "Google launches Gemini Decision 2, scoring 79 on the Artificial Analysis Decision Index",
+      "summary": "Gemini Decision 2 scores text, images, audio, video and PDFs against developer-defined questions in 120 to 170ms. It costs $0.10 per million input tokens with no output charge. Available now in Google AI Studio with a free tier and in preview on Google Cloud.",
+      "why": "Decision models let agents pick from fixed options in milliseconds instead of generating text. Google's second-generation entry ties for first on the Artificial Analysis index at $0.10 per million input tokens with no output charge, sharpening a category Jev defined three months ago.",
+      "published": "2026-12-15T21:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "anthropic-disrupts-recruitment",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-disrupts-recruitment",
+      "headline": "Anthropic, OpenAI and Meta disrupt Russian operation that used Claude to recruit fighters",
+      "summary": "A Moscow front company used AI tools as back-office support to recruit foreign nationals from Africa and South America for frontline combat in Ukraine. At least 190 people entered the pipeline and 15 reached Russia. Anthropic banned the accounts and shared indicators with authorities.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "anthropic-evaluator-principles",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-evaluator-principles",
+      "headline": "Anthropic proposes seven principles for laws requiring independent evaluators at frontier AI labs",
+      "summary": "Anthropic argues governments should mandate independent verification organizations inside frontier AI labs, with near-internal access and the right to publish findings. The principles cover catastrophic risk focus, independent funding and public reporting. The company urges legislation in 2027.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-desktop-apps-update",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "gemini-desktop-apps-update",
+      "headline": "Gemini for Mac makes computer use free and adds Apple Mail, Notes and Calendar connections",
+      "summary": "Free Gemini users on Mac can now run multi-step desktop and web tasks in a virtual display. Apple app connections let Gemini work with Mail, Notes, Reminders, Calendar and Messages. Windows gains a floating mini-chat, window sharing and local folder access.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://gemini.google/release-notes/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "google-flow-agent-preview",
+      "ai": "gemini",
+      "category": "feature",
+      "story": "google-flow-agent-preview",
+      "headline": "Google Flow agent enters preview for AI Ultra subscribers with multi-shot video creation",
+      "summary": "The redesigned Flow agent turns creative briefs into multi-shot videos up to 60 seconds in a single chat thread. It handles shot planning, voiceover with Lyria, motion graphics and targeted edits. Available on desktop at flow.google.com for eligible AI Ultra subscribers.",
+      "published": "2026-12-15T18:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/", "outlet": "Google", "kind": "official" }
+      ]
+    },
+    {
+      "id": "lyria-4-launch",
+      "ai": "gemini",
+      "category": "model",
+      "story": "lyria-4-launch",
+      "headline": "Google releases Lyria 4 music model that starts songs from hummed melodies and vocal samples",
+      "summary": "Lyria 4 plans a song before generating it, covering sections, tempo and instrumentation for tracks up to five minutes. Users can start from recordings or hummed melodies and edit sections without regenerating. Rolling out in Flow Music, AI Studio, YouTube Shorts and the Gemini API.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/", "outlet": "Google DeepMind", "kind": "official" }
+      ]
+    },
+    {
+      "id": "nvidia-nemotron-decision",
+      "ai": "jev",
+      "category": "model",
+      "story": "nvidia-nemotron-decision",
+      "headline": "Nvidia releases Nemotron 3.5 Decision, an 8B open-weight model in Jev's decision category",
+      "summary": "Nvidia's first decision model has 8 billion parameters and is open-weight, letting users post-train it on their own data. It scores options in a single forward pass. Free on Hugging Face and hostable on AWS, Google Cloud and Azure. Early users include CrowdStrike, SAP and ServiceNow.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-uk-metr-report",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-uk-metr-report",
+      "headline": "Anthropic rejects UK Parliament's second request for unredacted METR safety report",
+      "summary": "Anthropic again refused to give the UK Business Committee the full METR report on AI R&D acceleration, citing commercial sensitivity. METR said Anthropic redacted most of its most informative evidence. Anthropic offered a confidential briefing instead.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "fable-next-routing",
+      "ai": "claude",
+      "category": "model",
+      "story": "fable-next-routing",
+      "headline": "Testers report Fable 5.2 in Claude Code routing some users to unreleased Fable Next",
+      "summary": "TestingCatalog reports that Fable 5.2 in Claude Code sends some users to Fable Next, an unreleased Anthropic checkpoint. A source says it outperforms the November Opus Next.",
+      "published": "2026-12-16T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "openai-federal-agency",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-federal-agency",
+      "headline": "OpenAI proposes new federal agency to oversee AI, The Information reports",
+      "summary": "Sam Altman is pitching the idea of a new federal agency for AI oversight to lawmakers, according to The Information. No details on the proposed agency's scope or structure were visible beyond the headline.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.theinformation.com/", "outlet": "The Information", "kind": "press" }
+      ]
+    },
+    {
+      "id": "mercor-hack-second",
+      "ai": "claude",
+      "category": "policy",
+      "story": "mercor-hack-second",
+      "headline": "Anthropic data supplier Mercor hacked for second time this year, The Information reports",
+      "summary": "Mercor, a recruiting startup that supplies domain experts to AI labs including Anthropic, was hacked again according to The Information. The first breach in spring 2026 exposed data on how clients build safety labels. Details of this second incident remain unclear.",
+      "published": "2026-12-15T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.theinformation.com/", "outlet": "The Information", "kind": "press" }
+      ]
+    }
+  ]
+}

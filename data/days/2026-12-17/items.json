@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-17",
+  "top": "gemini-live-duplex-1",
+  "items": [
+    {
+      "id": "gemini-live-duplex-1",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-live-duplex-1",
+      "headline": "Google releases Gemini Live Duplex 1, its first model that listens, watches and speaks at the same time",
+      "summary": "Gemini Live Duplex 1 runs full duplex, holding a natural two-way conversation while watching a camera or screen feed. Gemini Live 1 ships alongside it with 70-plus language support and over 2,000 voices. Both are available now in Google AI Studio and the Live Interactions API.",
+      "why": "Full-duplex voice and video changes what real-time AI assistants can do, from tutoring to live troubleshooting. With Duplex 1 ranking first on the Artificial Analysis Speech-to-Speech Index and Live 1 ranking third, Google takes the lead in a category that every frontier lab is now racing to win.",
+      "published": "2026-12-16T20:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/", "outlet": "Google", "kind": "official" },
+        { "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gemini-titanium",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-titanium",
+      "headline": "Google DeepMind launches Gemini Titanium, a frontier cybersecurity model that found 140 Chrome vulnerabilities",
+      "summary": "Gemini Titanium covers vulnerability discovery, exploitation, penetration testing, patching and reverse engineering. Five security researchers found over 100 zero-days in a 48-hour test. Access is limited to approved partners through the new Fairwind Beacon tier at $6 per million input tokens.",
+      "published": "2026-12-16T16:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", "outlet": "Google DeepMind", "kind": "official" },
+        { "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-mhs-arm",
+      "ai": "claude",
+      "category": "feature",
+      "story": "anthropic-mhs-arm",
+      "headline": "Anthropic expands Model Hardware Standard with Arm, adding fleet-scale device control and chip partners",
+      "summary": "MHS now coordinates large device fleets across a network and runs on low-power sensors. Arm is a lead co-developer, Infineon and NXP are making chips compatible, Universal Robots is integrating it, and AWS and Oracle are adding cloud support. The standard is heading toward open source.",
+      "published": "2026-12-16T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/model-hardware-standard-arm", "outlet": "Anthropic", "kind": "official" }
+      ]
+    },
+    {
+      "id": "jev-1-16-ltsafe",
+      "ai": "jev",
+      "category": "model",
+      "story": "jev-1-16-ltsafe",
+      "headline": "TypeSafe AI releases Jev 1.16, its first long-term support model with a 24-month guaranteed lifespan",
+      "summary": "Jev 1.16 is the first LTSafe model, with 12 months' notice before deprecation. It adds HIPAA compliance, team workspaces and a US-only endpoint at a 10% premium. Launch pricing is 50% off through December 31. Deprecation notices for 1.13 and 1.14 are expected within a month.",
+      "published": "2026-12-16T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://typesafe.ai/blog/jev-1-16", "outlet": "TypeSafe AI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "safety-standards-allegations",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "safety-standards-allegations",
+      "headline": "Former researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Four former employees filed sworn statements in a state AG lawsuit. They allege OpenAI let launch teams approve their own safety cases and pressured researchers to present risks more favorably. A former Anthropic researcher says the firm revised its safety policy days before launching Opus 4.",
+      "published": "2026-12-17T00:21:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-agent-website-access",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "openai-agent-website-access",
+      "headline": "OpenAI says it halved the rate at which top websites block ChatGPT agents, Bloomberg reports",
+      "summary": "OpenAI cut bot-blocking rates by more than half across the top 1,000 websites over a couple of weeks in November, according to Glen Coates, OpenAI's head of app platform. Amazon, eBay and United Airlines still bar third-party agents.",
+      "published": "2026-12-16T14:44:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents", "outlet": "Bloomberg", "kind": "press" }
+      ]
+    },
+    {
+      "id": "chatgpt-social-profiles",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-social-profiles",
+      "headline": "OpenAI works on social features for ChatGPT profiles, TestingCatalog reports",
+      "summary": "Users may soon publish posts with a title, description, prompt and attached generations, turning ChatGPT profiles into a social feed. The feature was spotted in code but has not been officially announced.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-works-on-new-social-features-for-chatgpt-profiles/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "openai-trusted-access",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "openai-trusted-access",
+      "headline": "OpenAI prepares model preview waitlist under Trusted Access program, TestingCatalog reports",
+      "summary": "Invited users would apply with a paid plan, a Persona ID check and a questionnaire to access unreleased models. Approved previews would appear in the Codex model picker. The feature was found in code but has not been announced.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    }
+  ]
+}

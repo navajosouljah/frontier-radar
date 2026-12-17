@@ -1,10 +1,10 @@
 {
   "flagship": "Gemini 4 Carbon",
-  "newest": "2026-12-15",
+  "newest": "2026-12-16",
   "plans_from": "$20 / month (Google AI Pro)",
   "sources": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "outlet": "Google",
       "kind": "official"
     },

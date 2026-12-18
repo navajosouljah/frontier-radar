@@ -40,5 +40,17 @@
     "date": "2026-12-11",
     "kind": "open-advisories",
     "reason": "3 open advisory(ies): GHSA-m7qm-2mjr-2h4q high (unpatched), GHSA-3pvh-63gf-j9mw high (unpatched), GHSA-7j3j-qj83-9qv4 moderate (unpatched)"
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "date": "2026-12-18",
+    "kind": "open-advisories",
+    "reason": "17 open CVE(s) found by search: CVE-2026-7396 moderate (unpatched), CVE-2026-9351 moderate (unpatched), CVE-2026-10220 moderate (unpatched), CVE-2026-11461 low (unpatched), CVE-2026-14625 low (unpatched), CVE-2026-14626 low (unpatched), CVE-2026-14627 low (unpatched), CVE-2026-14628 moderate (unpatched), CVE-2026-18773 low (unpatched), CVE-2026-18774 low (unpatched), CVE-2026-18775 low (unpatched), CVE-2026-84287 low (unpatched), CVE-2026-84288 low (unpatched), CVE-2026-84289 low (unpatched), CVE-2026-85105 moderate (unpatched), CVE-2026-85106 moderate (unpatched), CVE-2026-85107 moderate (unpatched)"
+  },
+  {
+    "repo": "koala73/worldmonitor",
+    "date": "2026-12-18",
+    "kind": "open-advisories",
+    "reason": "5 open advisory(ies): GHSA-9m4c-824h-m4xw moderate (unpatched), GHSA-hcq5-jm84-2395 moderate (unpatched), GHSA-f6gj-3v7v-j75q low (unpatched), GHSA-2x6r-qq54-mmhr high (unpatched), GHSA-r649-4cqj-w93h high (unpatched)"
   }
 ]

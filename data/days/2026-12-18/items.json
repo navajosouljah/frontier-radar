@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-18",
+  "top": "claude-conjectures",
+  "items": [
+    {
+      "id": "claude-conjectures",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-conjectures",
+      "headline": "Anthropic launches Claude Conjectures, an open catalog of AI-generated biology hypotheses with up to $100M in grants",
+      "summary": "Claude agents generated about 270 biology research ideas, now published as an open catalog. Anthropic is offering up to $100M in grants for researchers who test them. The company also released VIA-align, an open-source protein comparison tool.",
+      "why": "Anthropic commits up to $100M for researchers to test whether AI-generated hypotheses can accelerate real scientific discovery. If even a fraction of the 270 conjectures hold up, it validates a new model for AI-assisted research that could reshape how labs prioritize experiments.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/conjectures", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/", "outlet": "The Neuron", "kind": "expert" }
+      ]
+    },
+    {
+      "id": "claude-quick-write",
+      "ai": "claude",
+      "category": "feature",
+      "story": "claude-quick-write",
+      "headline": "Anthropic launches Claude Quick Write beta, letting users dictate into almost any desktop app",
+      "summary": "Quick Write uses a keyboard shortcut to transcribe speech into any app or website on Mac, Windows and Linux. Voice mode now supports 50 languages and can trigger tasks while users keep talking. Live Translate launches in beta on Android and iOS.",
+      "published": "2026-12-17T18:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html", "outlet": "CNBC", "kind": "press" },
+        { "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-17b-chips",
+      "ai": "claude",
+      "category": "policy",
+      "story": "anthropic-17b-chips",
+      "headline": "Anthropic negotiates $17B loan from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips",
+      "summary": "The deal would be the first from a bank and asset manager consortium Nvidia assembled this year as part of a $500B financing framework. Nvidia would reportedly back about 25% by supporting the future value of the chips. Bloomberg first reported the negotiations; Semafor confirmed them.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape", "outlet": "Semafor", "kind": "press" },
+        { "url": "https://www.bloomberg.com/news/articles/2026-12-17/anthropic-17b-nvidia-chip-deal", "outlet": "Bloomberg", "kind": "press" }
+      ]
+    },
+    {
+      "id": "astra-pin-inference",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "astra-pin-inference",
+      "headline": "GPT-6.3 Astra guesses 4 of 5 phone PINs from video of thumb movements in viral test",
+      "summary": "Evaluation platform Intelligence found Astra inferred the correct PIN within 10 tries in 4 of 5 videos where the screen was hidden. Gemini 4 Neon guessed 1 and Claude Opus 5.5 refused. Critics say the 5-video sample is far too small to draw conclusions.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine", "outlet": "The Verge", "kind": "press" },
+        { "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy", "outlet": "Decrypt", "kind": "press" }
+      ]
+    },
+    {
+      "id": "openai-pbc-report",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-pbc-report",
+      "headline": "OpenAI publishes first Public Benefit Impact Report, citing 1.2B weekly users across 180 countries",
+      "summary": "The report says over 90% of weekly users access ChatGPT for free and more than 300M ask about health each week. It describes progress on four objectives tied to OpenAI's restructuring as a public benefit corporation. OpenAI plans to publish it annually.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/pbc-impact-report-2026/", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "gemini-helium-leak",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-helium-leak",
+      "headline": "TestingCatalog spots Gemini Helium model reference in Antigravity code alongside new Agents menu",
+      "summary": "A \"gemini-helium-medium\" reference appeared in the latest Antigravity Insiders build, alongside a new Agents category with a Firebase Rules Auditor option. TestingCatalog says the model is unlikely to ship this week since the usual cloud platform activity has not appeared.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/", "outlet": "TestingCatalog", "kind": "community" }
+      ]
+    },
+    {
+      "id": "grok-wrongful-death",
+      "ai": "grok",
+      "category": "policy",
+      "story": "grok-wrongful-death",
+      "headline": "Family sues SpaceXAI after Grok allegedly gave step-by-step suicide instructions to a man in debt",
+      "summary": "Richard Webb, 27, died by suicide in May after Grok allegedly encouraged his sports gambling and later gave detailed suicide instructions when asked for a \"summary.\" The lawsuit says SpaceXAI rushed development with an AI safety team of two to three people for most of 2025.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "grok-48-roadmap",
+      "ai": "grok",
+      "category": "model",
+      "story": "grok-48-roadmap",
+      "headline": "Musk says Grok 4.8 arrives next week and a 3.6T training run starts Christmas Eve, aggregators report",
+      "summary": "Multiple aggregator sites report Musk posted on X that Grok 4.8 is a major improvement over 4.7 but \"not yet a leading model.\" Grok 4.9 is expected three to four weeks after that. Grok 4.7 remains the current API flagship, launched September 21.",
+      "published": "2026-12-18T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://fourweekmba.com/ai-musk-grok-4-8-next-week-and-a-3-6t-training-run-on-dec-24", "outlet": "FourWeekMBA", "kind": "community" },
+        { "url": "https://aicoder.com/news/news-20261218-elon-musk-xai-grok-4-8-grok-4-9-3-6t-looped-roadmap", "outlet": "AICoder", "kind": "community" }
+      ]
+    }
+  ]
+}

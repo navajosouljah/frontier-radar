@@ -5735,5 +5735,58 @@
         "flags": []
       }
     }
+  },
+  "anthropics/rattle": {
+    "repo": "anthropics/rattle",
+    "checked": "2026-12-19",
+    "verdict": "REVIEW",
+    "reasons": [
+      "activity: 16375 stars on 1 contributor(s); 16375 stars on only 1 commit(s)"
+    ],
+    "checks": {
+      "advisories": {
+        "source": "public-page",
+        "url": "https://github.com/anthropics/rattle/security/advisories",
+        "count": 0,
+        "latestRelease": null,
+        "items": []
+      },
+      "searches": {
+        "engine": "hn+nvd",
+        "queries": [
+          "anthropics/rattle CVE",
+          "anthropics/rattle vulnerability",
+          "anthropics/rattle malware",
+          "anthropics/rattle scam"
+        ],
+        "results": 20,
+        "errors": 0,
+        "hits": [],
+        "fallbacks": 4,
+        "nvd": {
+          "results": 0
+        },
+        "cves": []
+      },
+      "activity": {
+        "source": "public-page",
+        "canonical": "anthropics/rattle",
+        "stars": 16375,
+        "forks": 1011,
+        "watchers": 130,
+        "openIssues": 140,
+        "hasIssues": true,
+        "contributors": 1,
+        "commits": 1,
+        "created": "2026-12-17",
+        "pushed": "2026-12-17",
+        "archived": false,
+        "ageDays": 3,
+        "flags": [
+          "16375 stars on 1 contributor(s)",
+          "16375 stars on only 1 commit(s)"
+        ]
+      }
+    }
   }
 }

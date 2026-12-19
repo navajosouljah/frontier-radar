@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T13:07:38.675Z",
+  "fetched": "2026-12-19T13:25:04.955Z",
   "source": "https://raw.githubusercontent.com/navajosouljah/repo-radar/main/data/blocklist.json",
   "repos": [
     {
@@ -325,6 +325,12 @@
       "date": "2026-12-11",
       "kind": "open-advisories",
       "reason": "2 open advisory(ies): GHSA-3w7c-xq6m-jjwx high (unpatched), GHSA-5g7p-q5gj-xqqx critical (unpatched)"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "date": "2026-12-18",
+      "kind": "open-advisories",
+      "reason": "1 open CVE(s) found by search: CVE-2026-136447 low (unpatched)"
     }
   ]
 }

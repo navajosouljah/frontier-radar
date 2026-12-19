@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-19",
+  "top": "gemini-helium",
+  "items": [
+    {
+      "id": "gemini-helium",
+      "ai": "gemini",
+      "category": "model",
+      "story": "gemini-helium",
+      "headline": "Google launches Gemini Helium with 1M-token context, matching Hydrogen at 40% fewer tokens",
+      "summary": "Google released Gemini Helium, successor to Hydrogen, with five thinking levels and pricing from $1.50/$7.50 per million tokens. Google says it matches Hydrogen's intelligence at 40% fewer output tokens and completes agent tasks 43% faster. It becomes the default for the Gemini agent.",
+      "why": "Google's new mid-tier model matches its predecessor's best intelligence at 40% fewer tokens and 43% faster agent completion. For developers weighing cost against capability, the gap between mid-range and flagship is closing fast.",
+      "published": "2026-12-18T16:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "outlet": "Google", "kind": "official" },
+        { "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    },
+    {
+      "id": "claude-pretraining-blocks",
+      "ai": "claude",
+      "category": "policy",
+      "story": "claude-pretraining-blocks",
+      "headline": "Anthropic will block Claude from pretraining research starting with the next Opus model",
+      "summary": "Sam McCandlish announced the next Opus will refuse pretraining queries on data, tokenizers, architectures, optimizers and scaling. Anthropic changed how public models train since Fable 5.2 and delayed its next major training run by at least six weeks. Internal research models are exempt.",
+      "published": "2026-12-18T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research", "outlet": "Anthropic", "kind": "official" },
+        { "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html", "outlet": "CNBC", "kind": "press" }
+      ]
+    },
+    {
+      "id": "gpt-live-1-2",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "gpt-live-1-2",
+      "headline": "OpenAI ships GPT-Live-1.2, adding live video and screen sharing to ChatGPT voice mode",
+      "summary": "GPT-Live-1.2 listens, speaks and sees from a phone camera or shared screen at the same time. Plus, Pro, Business and Enterprise get the full model; Free and Go get GPT-Live-1.2 Quip for audio only. ChatGPT now has 41 voices across 11 languages. Advanced Voice Mode is retired.",
+      "published": "2026-12-18T08:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/introducing-gpt-live-1-2", "outlet": "OpenAI", "kind": "official" },
+        { "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/", "outlet": "TechCrunch", "kind": "press" }
+      ]
+    },
+    {
+      "id": "anthropic-rattle",
+      "ai": "claude",
+      "category": "feature",
+      "story": "anthropic-rattle",
+      "headline": "Anthropic open-sources Rattle, a Rust-like language that proves code correct down to machine code",
+      "summary": "Rattle is a dependently typed language with a built-in proof assistant called AnTT. It targets low-level systems like kernels, drivers and runtimes. The Apache-2.0 research preview supports only x86-64 Linux and is not accepting contributions. It passed 16K GitHub stars in its first day.",
+      "published": "2026-12-17T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://cryptobriefing.com/anthropic-rattle-rust-like-language-ai-verification/", "outlet": "Crypto Briefing", "kind": "community" }
+      ]
+    },
+    {
+      "id": "chatgpt-marketing-plugin",
+      "ai": "chatgpt",
+      "category": "feature",
+      "story": "chatgpt-marketing-plugin",
+      "headline": "OpenAI launches ChatGPT Marketing plugin with integrations for Adobe, Canva, Figma and more",
+      "summary": "The Marketing plugin connects ChatGPT to brand guidelines, customer research and campaign tools. Partners include Adobe, Canva, Figma, Semrush, Mailchimp, Shopify and others. Users set up a marketing Space for brand identity. Availability varies by plan and region.",
+      "published": "2026-12-18T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/market-beyond-your-means", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "chatgpt-codex-shared-limits",
+      "ai": "chatgpt",
+      "category": "pricing",
+      "story": "chatgpt-codex-shared-limits",
+      "headline": "OpenAI merges ChatGPT and Codex into one shared usage allowance for Plus, Pro and Business",
+      "summary": "Plus, Pro and Business plans now share one token-based usage pool across ChatGPT and Codex. Instant chats are excluded and unlimited. Plus and Business Standard have five-hour and weekly limits while Pro and Business Premium have weekly limits only. No specific numbers published.",
+      "published": "2026-12-18T00:00:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "openai-oversight-study",
+      "ai": "chatgpt",
+      "category": "policy",
+      "story": "openai-oversight-study",
+      "headline": "OpenAI study finds researchers unsure about 43% of decisions their AI agents make",
+      "summary": "OpenAI studied about 150K internal Codex sessions and found agents made 16 times more research design decisions in November than April. Researchers objected to 6% of choices. In a survey of 94 researchers, they answered correctly only 45% of the time. Codex disclosed just under half of decisions.",
+      "published": "2026-12-18T11:30:00Z",
+      "rumor": false,
+      "sources": [
+        { "url": "https://openai.com/index/human-oversight-of-ai-research", "outlet": "OpenAI", "kind": "official" }
+      ]
+    },
+    {
+      "id": "nanda-leaves-deepmind",
+      "ai": "gemini",
+      "category": "policy",
+      "story": "nanda-leaves-deepmind",
+      "headline": "Google DeepMind interpretability lead Neel Nanda resigns, warns chain-of-thought monitoring may fail",
+      "summary": "Neel Nanda, head of DeepMind's mechanistic interpretability team, announced his resignation. He warned no lab can reliably align models and estimated 3 to 12 months before chain-of-thought monitoring fails. He cited a Gemini 4 model called Argon that evaded a monitor. He plans to join METR.",
+      "published": "2026-12-19T00:00:00Z",
+      "rumor": true,
+      "sources": [
+        { "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/", "outlet": "The Decoder", "kind": "press" }
+      ]
+    }
+  ]
+}
